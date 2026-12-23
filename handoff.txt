@@ -1,0 +1,81 @@
+========================================================================
+FAIL HANDOFF PROJEK: WIRID-TASBIH (MuzRC/Wirid-Tasbih)
+Tarikh Kemaskini: 2026-12-23
+Package ID: com.muz.wiridtasbih
+Format Build: 1 Universal APK (Kotlin + Jetpack Compose, Gradle 8.9, AGP 8.7.3, JDK 21)
+========================================================================
+
+[ARAHAN WAJIB - DILARANG DIPADAM]
+1. Jana kod penuh untuk fail yang perlu diperbaiki dan simpan ke dalam folder zip sekali dengan laluan fail.
+2. Hanya bagi link download zip dalam chat dan jangan tunjuk kod. Fail handoff teks juga perlu dikemaskini setiap kali fail zip dijana.
+3. Jangan jana kod tanpa arahan.
+4. Bagi arahan termux git pull, rebase dan git push supaya tiada error masa push fail melalui termux.
+5. Sentiasa semak fail yang diperlukan dan minta pengguna bagi fail jika tiada dengan memberikan arahan termux salin fail ke folder download telefon. Gunakan folder berasingan di dalam folder download contohnya /semakan1/
+6. Jika kerja jana fail terlalu panjang sentiasa guna cara jana berfasa dan maklumkan kepada pengguna, semasa kerja berfasa jangan jana fail dari fasa sebelumnya kecuali jika ada fail perlu diubah.
+7. Sentiasa rekod senarai kerja yang sdh dilaksanakan, yang sedang dilaksanakan dan yang dalam perancangan untuk dilaksanakan.
+8. Semak jika app aq ada butang update manual dalam app yang download update terus menerus walau skrin off dan auto install update selepas download dan elakkan install freeze.
+9. Rekod struktur file yang dijana, diubah, diapadam atau ditambah.
+Arahan ini dilarang dipadam.
+
+========================================================================
+SPESIFIKASI PROJEK DIKUNCI
+========================================================================
+- Repositori: https://github.com/MuzRC/Wirid-Tasbih (Branch: main)
+- Secrets GitHub Actions sedia ada: GEMINI_API_KEY, KEY_ALIAS, KEY_PASSWORD, KEYSTORE_BASE64, STORE_PASSWORD
+- Kandungan Utama: Panduan Wirid & Doa Selepas Solat (Edisi 2026, Muhamad Naim Abd Manaf / akuislam.com) — kegunaan peribadi sahaja, kredit penyusun dipaparkan dalam app.
+- Bahagian Wirid: Teks Arab/Jawi berbaris tepat & kemas (RTL + fon tersimpan dalam app), sebutan Rumi, terjemahan Melayu, penapis Penuh (26 wirid) / RINGKAS (17 wirid), Doa Pilihan (01-08 + Tambahan + Penutup), Panduan Rumi/Adab/Asal Usul, pilihan saiz teks, serta suis tunjuk/sembunyi berasingan (Arab/Jawi, Rumi, Terjemahan).
+- Bahagian Tasbih: UI moden (Canvas progress ring), pilihan target (33, 99, 100, bebas), haptic, bunyi klik, keep screen on, zikir tersuai/harian.
+- Bahagian Kompas Kiblat: TYPE_ROTATION_VECTOR + low-pass filter, formula Great-Circle ke Kaabah, pembetulan deklinasi magnetik (GeomagneticField), pantauan medan magnet (uT) + amaran gangguan + panduan kalibrasi angka 8. Dasar lokasi selamat: GPS Live sebagai keutamaan, cache lokasi terakhir dengan label jelas, TIADA pilihan bandar default secara senyap.
+- Bahagian Tetapan & Kemas Kini (Arahan #8): Pilihan mod paparan (Sistem, Cerah, Gelap, AMOLED), pilihan palet warna (Hijau Zamrud & Emas, Biru Malam, Pasir Gurun), kawalan teks/haptik, kredit, dan butang Semak Kemas Kini Manual (muat turun latar belakang berterusan walau skrin off melalui Foreground Service + semakan SHA-256 + auto-pasang tanpa freeze).
+
+========================================================================
+SEMAKAN ARAHAN #8 (AUTO-UPDATE MANUAL)
+========================================================================
+- Status Semasa (Fasa 1): Infrastruktur version.json (termasuk downloadUrl & sha256) sudah disediakan dalam .github/workflows/build.yml dan BuildConfig.UPDATE_MANIFEST_URL sudah ditetapkan dalam app/build.gradle.kts.
+- Pelaksanaan Kod App: Dijadualkan pada Fasa 2 (permission & FileProvider), Fasa 4 (Foreground Service muat turun tahan skrin off + auto-install tanpa freeze), dan Fasa 10 (butang Semak Kemas Kini Manual di tab Tetapan).
+
+========================================================================
+SEMAKAN KESELAMATAN (FASA 1)
+========================================================================
+1. Tiada sebarang API key, token, kata laluan, atau keystore ditanam (hardcoded) dalam kod sumber atau BuildConfig.
+2. GEMINI_API_KEY hanya diguna pada pelayan GitHub Actions melalui header HTTP 'x-goog-api-key' (bukan parameter URL) dan ditapis ('***') jika berlaku ralat.
+3. Keystore dinyahkod ke folder sementara luar workspace (${{ runner.temp }}/release.keystore) dengan umask 077 / chmod 600, serta sentiasa dipadam di langkah akhir (if: always()).
+4. Tandatangan sandaran apksigner guna 'env:STORE_PASSWORD' dan 'env:KEY_PASSWORD' (tiada kata laluan dalam argumen baris arahan).
+5. Fail .gitignore melindungi semua fail *.keystore, *.jks, *.env, local.properties, *.apk, dan *.zip daripada ter-commit ke repositori awam.
+6. ProGuard/R8 dikonfigurasi membuang Log.v/Log.d/Log.i dalam binaan release.
+
+========================================================================
+PELAN 10 FASA & STATUS KERJA
+========================================================================
+[SUDAH DILAKSANAKAN]
+- Persediaan repo MuzRC/Wirid-Tasbih & 5 Repository Secrets.
+- Semakan build (3).yml & PDF panduan wirid-doa-selepas-solat-akuislam-2.0.pdf.
+- Fasa 1: Asas Gradle, .gitignore keselamatan, ProGuard/R8, dan .github/workflows/build.yml (1 Universal APK) + handoff.txt.
+
+[SEDANG DILAKSANAKAN]
+- Menunggu pengguna clone repo, ekstrak zip Fasa 1, dan push ke GitHub (dengan [skip ci] supaya CI tidak gagal sebelum Fasa 10 siap), kemudian menunggu arahan untuk Fasa 2.
+
+[DALAM PERANCANGAN]
+- Fasa 2: Manifest (semua permission & FileProvider), sumber asas, ikon vektor, & persediaan fon Arab/Jawi.
+- Fasa 3: Tema & palet warna (Sistem/Cerah/Gelap/AMOLED) + storan offline (tema, saiz teks, suis paparan, tasbih, cache lokasi).
+- Fasa 4: Enjin Auto-Update latar belakang (Arahan #8: tahan skrin off + SHA-256 + auto-install tanpa freeze) & skrin permission awal (Lokasi & Notifikasi).
+- Fasa 5: Data JSON Wirid Selepas Solat (01-26 lengkap, teks Arab berbaris disemak sahih, Rumi, Terjemahan, tag RINGKAS) + model & pemuat aset.
+- Fasa 6: Data JSON Doa Pilihan (01-08 berangkap + Doa Ringkas + Doa Penutup) & Panduan Rujukan (Panduan Rumi, Adab, Asal Usul, Soalan Lazim, Kredit).
+- Fasa 7: UI Tab Wirid (penapis Penuh/Ringkas, RTL kemas, kawalan saiz teks & suis tunjuk/sembunyi Arab/Rumi/Terjemahan), skrin Doa & Panduan.
+- Fasa 8: Modul Tasbih Digital (Canvas progress ring, target 33/99/100/bebas, haptic, bunyi klik, keep screen on, pautan dari Wirid 21/23/25).
+- Fasa 9: Enjin & UI Kompas Kiblat Tepat (Sensor Fusion, GeomagneticField, uT + amaran gangguan + kalibrasi angka 8, GPS Live + cache berlabel).
+- Fasa 10: Tab Tetapan (tukar tema/warna live, butang Semak Kemas Kini Manual), MainActivity.kt & integrasi penuh 4 tab (push tanpa [skip ci] untuk bina APK pertama).
+
+========================================================================
+REKOD STRUKTUR FAIL (DIJANA / DIUBAH / DIPADAM / DITAMBAH)
+========================================================================
+Fasa 1 (2026-12-23):
+- [DITAMBAH] .gitignore
+- [DITAMBAH] .github/workflows/build.yml
+- [DITAMBAH] settings.gradle.kts
+- [DITAMBAH] build.gradle.kts
+- [DITAMBAH] gradle.properties
+- [DITAMBAH] app/build.gradle.kts
+- [DITAMBAH] app/proguard-rules.pro
+- [DITAMBAH] handoff.txt
+(Tiada fail dipadam dalam Fasa 1.)
