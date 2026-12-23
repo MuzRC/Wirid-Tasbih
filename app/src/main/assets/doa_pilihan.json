@@ -1,0 +1,520 @@
+{
+  "items": [
+    {
+      "id": "doa_01",
+      "code": "DOA 01",
+      "title": "Doa Selepas Solat Pertama",
+      "category": "Doa Selepas Solat",
+      "sandaran": "Susunan doa yang lazim diamalkan. Menghimpunkan ayat al-Quran, doa ma’thur dan doa susunan ulama, dan tidak disandarkan sebagai satu hadis yang lengkap.",
+      "stanzas": [
+        {
+          "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+          "rumi": "Bismillāhir-raḥmānir-raḥīm.",
+          "translation": "Dengan nama Allah, Yang Maha Pemurah lagi Maha Penyayang.",
+          "note": ""
+        },
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، وَالصَّلَاةُ وَالسَّلَامُ عَلَىٰ أَشْرَفِ الْأَنْبِيَاءِ وَالْمُرْسَلِينَ، سَيِّدِنَا مُحَمَّدٍ وَعَلَىٰ آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
+          "rumi": "Al-ḥamdu lillāhi rabbil-‘ālamīn, waṣ-ṣalātu was-salāmu ‘alā asyrafil-anbiyā’i wal-mursalīn, sayyidinā Muḥammadin wa ‘alā ālihi wa ṣaḥbihi ajma‘īn.",
+          "translation": "Segala puji bagi Allah, Tuhan sekalian alam. Selawat dan salam ke atas semulia-mulia para nabi dan rasul, junjungan kami Nabi Muhammad, serta ke atas keluarga dan sahabat Baginda seluruhnya.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ تَقَبَّلْ مِنَّا صَلَاتَنَا وَدُعَاءَنَا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ، وَتُبْ عَلَيْنَا إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ.",
+          "rumi": "Allāhumma taqabbal minnā ṣalātanā wa du‘ā’anā innaka antas-samī‘ul-‘alīm, wa tub ‘alainā innaka antat-tawwābur-raḥīm.",
+          "translation": "Ya Allah, terimalah solat dan doa kami. Sesungguhnya Engkau Maha Mendengar lagi Maha Mengetahui. Terimalah taubat kami, sesungguhnya Engkau Maha Penerima taubat lagi Maha Penyayang.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ اجْعَلْ دِينَنَا دِينَ النَّبِيِّ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَإِسْلَامَنَا إِسْلَامَ الْمُسْلِمِينَ، وَإِيمَانَنَا إِيمَانَ الْمُؤْمِنِينَ، وَصَلَاتَنَا صَلَاةَ الْخَاشِعِينَ.",
+          "rumi": "Allāhummaj‘al dīnanā dīnan-nabiyyi Muḥammadin ṣallallāhu ‘alaihi wa sallam, wa islāmanā islāmal-muslimīn, wa īmānanā īmānal-mu’minīn, wa ṣalātanā ṣalātal-khāsyi‘īn.",
+          "translation": "Ya Allah, jadikanlah agama kami agama Nabi Muhammad SAW, keislaman kami keislaman orang-orang Islam, keimanan kami keimanan orang-orang beriman, dan solat kami solat orang-orang yang khusyuk.",
+          "note": ""
+        },
+        {
+          "arabic": "وَأَعْمَالَنَا أَعْمَالَ الصَّالِحِينَ، وَنِيَّتَنَا نِيَّةَ الْمُخْلِصِينَ، وَذُنُوبَنَا يَا اللَّهُ ذُنُوبَ الْمُسْتَغْفِرِينَ.",
+          "rumi": "Wa a‘mālanā a‘mālaṣ-ṣāliḥīn, wa niyyatanā niyyatal-mukhliṣīn, wa dzunūbanā yā Allāhu dzunūbal-mustaghfirīn.",
+          "translation": "Jadikanlah amalan kami amalan orang-orang soleh, niat kami niat orang-orang yang ikhlas, dan dosa-dosa kami, ya Allah, seperti dosa orang-orang yang beristighfar lalu diampunkan.",
+          "note": ""
+        },
+        {
+          "arabic": "وَحَيَاتَنَا حَيَاةَ الْعُلَمَاءِ، وَمَوْتَنَا بِمَوْتِ الشُّهَدَاءِ، وَأَدْخِلْنَا الْجَنَّةَ مَعَ الْأَنْبِيَاءِ عَلَيْهِمُ الصَّلَاةُ وَالسَّلَامُ.",
+          "rumi": "Wa ḥayātanā ḥayātal-‘ulamā’, wa mautanā bimautisy-syuhadā’, wa adkhilnal-jannata ma‘al-anbiyā’i ‘alaihimuṣ-ṣalātu was-salām.",
+          "translation": "Jadikanlah hidup kami seperti kehidupan para ulama, dan kematian kami seperti kematian para syuhada. Masukkanlah kami ke dalam syurga bersama para nabi, ke atas mereka selawat dan salam.",
+          "note": ""
+        },
+        {
+          "arabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ.",
+          "rumi": "Rabbanā ātinā fid-dunyā ḥasanataw wa fil-ākhirati ḥasanataw wa qinā ‘adzāban-nār.",
+          "translation": "Wahai Tuhan kami, kurniakanlah kepada kami kebaikan di dunia dan kebaikan di akhirat, dan peliharalah kami daripada azab neraka.",
+          "note": "Surah al-Baqarah: 201"
+        },
+        {
+          "arabic": "وَصَلَّى اللَّهُ عَلَىٰ خَيْرِ خَلْقِهِ سَيِّدِنَا مُحَمَّدٍ وَعَلَىٰ آلِهِ وَصَحْبِهِ وَسَلَّمَ، سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ، وَسَلَامٌ عَلَى الْمُرْسَلِينَ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.",
+          "rumi": "Wa ṣallallāhu ‘alā khairi khalqihi sayyidinā Muḥammadin wa ‘alā ālihi wa ṣaḥbihi wa sallam, subḥāna rabbika rabbil-‘izzati ‘ammā yaṣifūn, wa salāmun ‘alal-mursalīn, wal-ḥamdu lillāhi rabbil-‘ālamīn.",
+          "translation": "Semoga Allah melimpahkan selawat dan salam ke atas sebaik-baik makhluk-Nya, junjungan kami Nabi Muhammad, serta keluarga dan sahabat Baginda. Maha Suci Tuhanmu, Tuhan Yang Maha Mulia, daripada apa yang mereka sifatkan. Sejahtera ke atas para rasul, dan segala puji bagi Allah, Tuhan sekalian alam.",
+          "note": "Surah as-Saffat: 180–182"
+        }
+      ]
+    },
+    {
+      "id": "doa_02",
+      "code": "DOA 02",
+      "title": "Doa Selepas Solat Kedua",
+      "category": "Doa Selepas Solat",
+      "sandaran": "Susunan doa yang lazim diamalkan. Menghimpunkan ayat al-Quran, doa ma’thur dan doa susunan ulama, dan tidak disandarkan sebagai satu hadis yang lengkap.",
+      "stanzas": [
+        {
+          "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+          "rumi": "Bismillāhir-raḥmānir-raḥīm.",
+          "translation": "Dengan nama Allah, Yang Maha Pemurah lagi Maha Penyayang.",
+          "note": ""
+        },
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، حَمْدًا يُوَافِي نِعَمَهُ وَيُكَافِئُ مَزِيدَهُ، يَا رَبَّنَا لَكَ الْحَمْدُ كَمَا يَنْبَغِي لِجَلَالِ وَجْهِكَ وَعَظِيمِ سُلْطَانِكَ.",
+          "rumi": "Al-ḥamdu lillāhi rabbil-‘ālamīn, ḥamday yuwāfī ni‘amahu wa yukāfi’u mazīdah, yā rabbanā lakal-ḥamdu kamā yanbaghī lijalāli wajhika wa ‘aẓīmi sulṭānik.",
+          "translation": "Segala puji bagi Allah, Tuhan sekalian alam, dengan pujian yang setimpal dengan nikmat-nikmat-Nya dan sepadan dengan tambahan kurnia-Nya. Wahai Tuhan kami, bagi-Mu segala puji sebagaimana layak bagi keagungan zat-Mu dan kebesaran kekuasaan-Mu.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ صَلِّ عَلَىٰ سَيِّدِنَا مُحَمَّدٍ فِي الْأَوَّلِينَ وَالْآخِرِينَ، وَسَلِّمْ، وَرَضِيَ اللَّهُ تَعَالَىٰ عَنْ سَادَاتِنَا أَصْحَابِ سَيِّدِنَا رَسُولِ اللَّهِ أَجْمَعِينَ.",
+          "rumi": "Allāhumma ṣalli ‘alā sayyidinā Muḥammadin fil-awwalīna wal-ākhirīn, wa sallim, wa raḍiyallāhu ta‘ālā ‘an sādātinā aṣḥābi sayyidinā rasūlillāhi ajma‘īn.",
+          "translation": "Ya Allah, limpahkanlah selawat ke atas junjungan kami Nabi Muhammad dalam kalangan orang terdahulu dan terkemudian, serta limpahkanlah salam. Semoga Allah Ta‘ala meredai para pemimpin kami, iaitu sahabat-sahabat Rasulullah seluruhnya.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ أَحْيِنَا بِالْإِيمَانِ، وَاحْشُرْنَا بِالْإِيمَانِ، وَأَدْخِلْنَا الْجَنَّةَ مَعَ الْإِيمَانِ، بِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ. اللَّهُمَّ أَعِنَّا عَلَىٰ ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ.",
+          "rumi": "Allāhumma aḥyinā bil-īmān, waḥsyurnā bil-īmān, wa adkhilnal-jannata ma‘al-īmān, biraḥmatika yā arḥamar-rāḥimīn. Allāhumma a‘innā ‘alā dzikrika wa syukrika wa ḥusni ‘ibādatik.",
+          "translation": "Ya Allah, hidupkanlah kami dengan iman, himpunkanlah kami dengan iman, dan masukkanlah kami ke dalam syurga bersama iman, dengan rahmat-Mu, wahai Tuhan Yang Maha Penyayang daripada segala yang penyayang. Ya Allah, bantulah kami untuk mengingati-Mu, bersyukur kepada-Mu dan beribadah kepada-Mu dengan sebaik-baiknya.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ إِنَّا نَسْأَلُكَ الْهُدَىٰ وَالتُّقَىٰ وَالْعَفَافَ وَالْغِنَىٰ.",
+          "rumi": "Allāhumma innā nas’alukal-hudā wat-tuqā wal-‘afāfa wal-ghinā.",
+          "translation": "Ya Allah, kami memohon kepada-Mu petunjuk, ketakwaan, kehormatan diri dan kecukupan.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ تَقَبَّلْ مِنَّا صَلَاتَنَا تَامَّةً، وَاغْفِرْ لَنَا ذُنُوبَنَا عَامَّةً، وَلَا تُعَذِّبْنَا إِلَىٰ يَوْمِ الْقِيَامَةِ، إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ.",
+          "rumi": "Allāhumma taqabbal minnā ṣalātanā tāmmah, waghfir lanā dzunūbanā ‘āmmah, wa lā tu‘adzdzibnā ilā yaumil-qiyāmah, innaka ‘alā kulli syai’in qadīr.",
+          "translation": "Ya Allah, terimalah solat kami dengan sempurna, ampunkanlah dosa-dosa kami seluruhnya, dan janganlah Engkau seksa kami hingga hari kiamat. Sesungguhnya Engkau Maha Berkuasa atas segala sesuatu.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ اغْفِرْ لَنَا ذُنُوبَنَا وَلِوَالِدَيْنَا وَارْحَمْهُمَا كَمَا رَبَّيَانَا صَغِيرًا.",
+          "rumi": "Allāhummaghfir lanā dzunūbanā wa liwālidainā warḥamhumā kamā rabbayānā ṣaghīrā.",
+          "translation": "Ya Allah, ampunkanlah dosa-dosa kami dan dosa kedua ibu bapa kami. Kasihanilah mereka berdua sebagaimana mereka memelihara dan mendidik kami semasa kecil.",
+          "note": "Lihat Surah al-Isra’: 24"
+        },
+        {
+          "arabic": "اللَّهُمَّ أَحْيِنَا بِحَيَاةِ الْعُلَمَاءِ، وَأَمِتْنَا بِمَوْتِ الشُّهَدَاءِ، وَاحْشُرْنَا فِي زُمْرَةِ الْأَوْلِيَاءِ، وَأَدْخِلْنَا الْجَنَّةَ مَعَ الْأَنْبِيَاءِ عَلَيْهِمُ الصَّلَاةُ وَالسَّلَامُ.",
+          "rumi": "Allāhumma aḥyinā biḥayātil-‘ulamā’, wa amitnā bimautisy-syuhadā’, waḥsyurnā fī zumratil-auliyā’, wa adkhilnal-jannata ma‘al-anbiyā’i ‘alaihimuṣ-ṣalātu was-salām.",
+          "translation": "Ya Allah, hidupkanlah kami seperti kehidupan para ulama, matikanlah kami seperti kematian para syuhada, himpunkanlah kami dalam golongan para wali, dan masukkanlah kami ke dalam syurga bersama para nabi, ke atas mereka selawat dan salam.",
+          "note": ""
+        },
+        {
+          "arabic": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً، إِنَّكَ أَنْتَ الْوَهَّابُ.",
+          "rumi": "Rabbanā lā tuzigh qulūbanā ba‘da idz hadaitanā wa hab lanā mil ladunka raḥmah, innaka antal-wahhāb.",
+          "translation": "Wahai Tuhan kami, janganlah Engkau pesongkan hati kami setelah Engkau memberi petunjuk kepada kami, dan kurniakanlah kepada kami rahmat dari sisi-Mu. Sesungguhnya Engkaulah Maha Pemberi.",
+          "note": "Surah Ali ‘Imran: 8"
+        },
+        {
+          "arabic": "رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِي أَمْرِنَا وَثَبِّتْ أَقْدَامَنَا، وَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ.",
+          "rumi": "Rabbanaghfir lanā dzunūbanā wa isrāfanā fī amrinā wa thabbit aqdāmanā, wanṣurnā ‘alal-qaumil-kāfirīn.",
+          "translation": "Wahai Tuhan kami, ampunkanlah dosa-dosa kami dan sikap melampau kami dalam urusan kami, teguhkanlah pendirian kami dan tolonglah kami menghadapi kaum yang kafir.",
+          "note": "Surah Ali ‘Imran: 147"
+        },
+        {
+          "arabic": "رَبَّنَا فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّئَاتِنَا وَتَوَفَّنَا مَعَ الْأَبْرَارِ.",
+          "rumi": "Rabbanā faghfir lanā dzunūbanā wa kaffir ‘annā sayyi’ātinā wa tawaffanā ma‘al-abrār.",
+          "translation": "Wahai Tuhan kami, ampunkanlah dosa-dosa kami, hapuskanlah kesalahan-kesalahan kami dan wafatkanlah kami bersama orang-orang yang berbakti.",
+          "note": "Surah Ali ‘Imran: 193"
+        },
+        {
+          "arabic": "اللَّهُمَّ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ. اللَّهُمَّ اخْتِمْ لَنَا يَا اللَّهُ بِحُسْنِ الْخَاتِمَةِ، وَلَا تَخْتِمْ عَلَيْنَا يَا اللَّهُ بِسُوءِ الْخَاتِمَةِ.",
+          "rumi": "Allāhumma rabbanā ātinā fid-dunyā ḥasanataw wa fil-ākhirati ḥasanataw wa qinā ‘adzāban-nār. Allāhummakhtim lanā yā Allāhu biḥusnil-khātimah, wa lā takhtim ‘alainā yā Allāhu bisū’il-khātimah.",
+          "translation": "Ya Allah, wahai Tuhan kami, kurniakanlah kepada kami kebaikan di dunia dan kebaikan di akhirat, dan peliharalah kami daripada azab neraka. Ya Allah, akhirilah hidup kami dengan kesudahan yang baik, dan janganlah Engkau akhiri hidup kami, ya Allah, dengan kesudahan yang buruk.",
+          "note": ""
+        },
+        {
+          "arabic": "وَصَلَّى اللَّهُ عَلَىٰ سَيِّدِنَا مُحَمَّدٍ وَعَلَىٰ آلِهِ وَصَحْبِهِ وَسَلَّمَ، سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ، وَالسَّلَامُ عَلَى الْمُرْسَلِينَ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.",
+          "rumi": "Wa ṣallallāhu ‘alā sayyidinā Muḥammadin wa ‘alā ālihi wa ṣaḥbihi wa sallam, subḥāna rabbika rabbil-‘izzati ‘ammā yaṣifūn, was-salāmu ‘alal-mursalīn, wal-ḥamdu lillāhi rabbil-‘ālamīn.",
+          "translation": "Semoga Allah melimpahkan selawat dan salam ke atas junjungan kami Nabi Muhammad, serta keluarga dan sahabat Baginda. Maha Suci Tuhanmu, Tuhan Yang Maha Mulia, daripada apa yang mereka sifatkan. Sejahtera ke atas para rasul, dan segala puji bagi Allah, Tuhan sekalian alam.",
+          "note": "Surah as-Saffat: 180–182"
+        }
+      ]
+    },
+    {
+      "id": "doa_03",
+      "code": "DOA 03",
+      "title": "Doa Selepas Solat Ketiga",
+      "category": "Doa Selepas Solat",
+      "sandaran": "Susunan doa yang lazim diamalkan. Menghimpunkan ayat al-Quran, doa ma’thur dan doa susunan ulama, dan tidak disandarkan sebagai satu hadis yang lengkap.",
+      "stanzas": [
+        {
+          "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+          "rumi": "Bismillāhir-raḥmānir-raḥīm.",
+          "translation": "Dengan nama Allah, Yang Maha Pemurah lagi Maha Penyayang.",
+          "note": ""
+        },
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، وَالصَّلَاةُ وَالسَّلَامُ عَلَىٰ سَيِّدِ الْمُرْسَلِينَ وَإِمَامِ الْمُتَّقِينَ، وَعَلَىٰ آلِهِ أَهْلِ بَيْتِهِ وَصَحْبِهِ أَجْمَعِينَ.",
+          "rumi": "Al-ḥamdu lillāhi rabbil-‘ālamīn, waṣ-ṣalātu was-salāmu ‘alā sayyidil-mursalīna wa imāmil-muttaqīn, wa ‘alā ālihi ahli baitihi wa ṣaḥbihi ajma‘īn.",
+          "translation": "Segala puji bagi Allah, Tuhan sekalian alam. Selawat dan salam ke atas penghulu para rasul dan ikutan orang-orang bertakwa, serta ke atas keluarga Baginda, ahli rumah Baginda dan sahabat-sahabat Baginda seluruhnya.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ إِنَّا نَسْأَلُكَ سَلَامَةً فِي الدِّينِ وَعَافِيَةً فِي الْجَسَدِ، وَزِيَادَةً فِي الْعِلْمِ وَبَرَكَةً فِي الرِّزْقِ، وَتَوْبَةً قَبْلَ الْمَوْتِ وَرَحْمَةً عِنْدَ الْمَوْتِ، وَمَغْفِرَةً بَعْدَ الْمَوْتِ.",
+          "rumi": "Allāhumma innā nas’aluka salāmatan fid-dīni wa ‘āfiyatan fil-jasad, wa ziyādatan fil-‘ilmi wa barakatan fir-rizq, wa taubatan qablal-mauti wa raḥmatan ‘indal-maut, wa maghfiratam ba‘dal-maut.",
+          "translation": "Ya Allah, kami memohon kepada-Mu keselamatan dalam agama, kesihatan tubuh badan, pertambahan ilmu, keberkatan rezeki, taubat sebelum mati, rahmat ketika mati dan keampunan selepas mati.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ هَوِّنْ عَلَيْنَا فِي سَكَرَاتِ الْمَوْتِ، وَالنَّجَاةَ مِنَ النَّارِ وَالْعَفْوَ عِنْدَ الْحِسَابِ.",
+          "rumi": "Allāhumma hawwin ‘alainā fī sakarātil-maut, wan-najāta minan-nāri wal-‘afwa ‘indal-ḥisāb.",
+          "translation": "Ya Allah, permudahkanlah kami ketika menghadapi sakaratul maut, dan kurniakanlah kami keselamatan daripada neraka serta kemaafan ketika hisab.",
+          "note": ""
+        },
+        {
+          "arabic": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً، إِنَّكَ أَنْتَ الْوَهَّابُ.",
+          "rumi": "Rabbanā lā tuzigh qulūbanā ba‘da idz hadaitanā wa hab lanā mil ladunka raḥmah, innaka antal-wahhāb.",
+          "translation": "Wahai Tuhan kami, janganlah Engkau pesongkan hati kami setelah Engkau memberi petunjuk kepada kami, dan kurniakanlah kepada kami rahmat dari sisi-Mu. Sesungguhnya Engkaulah Maha Pemberi.",
+          "note": "Surah Ali ‘Imran: 8"
+        },
+        {
+          "arabic": "اللَّهُمَّ أَحْيِنَا بِالْإِيمَانِ، وَأَمِتْنَا بِالْإِيمَانِ، وَأَدْخِلْنَا الْجَنَّةَ مَعَ الْإِيمَانِ. اللَّهُمَّ اغْفِرْ لَنَا ذُنُوبَنَا وَلِوَالِدَيْنَا وَارْحَمْهُمَا كَمَا رَبَّيَانَا صَغِيرًا.",
+          "rumi": "Allāhumma aḥyinā bil-īmān, wa amitnā bil-īmān, wa adkhilnal-jannata ma‘al-īmān. Allāhummaghfir lanā dzunūbanā wa liwālidainā warḥamhumā kamā rabbayānā ṣaghīrā.",
+          "translation": "Ya Allah, hidupkanlah kami dengan iman, matikanlah kami dengan iman, dan masukkanlah kami ke dalam syurga bersama iman. Ya Allah, ampunkanlah dosa-dosa kami dan dosa kedua ibu bapa kami. Kasihanilah mereka berdua sebagaimana mereka memelihara dan mendidik kami semasa kecil.",
+          "note": "Lihat Surah al-Isra’: 24"
+        },
+        {
+          "arabic": "اللَّهُمَّ اخْتِمْ لَنَا بِحُسْنِ الْخَاتِمَةِ، وَلَا تَخْتِمْ عَلَيْنَا بِسُوءِ الْخَاتِمَةِ.",
+          "rumi": "Allāhummakhtim lanā biḥusnil-khātimah, wa lā takhtim ‘alainā bisū’il-khātimah.",
+          "translation": "Ya Allah, akhirilah hidup kami dengan kesudahan yang baik, dan janganlah Engkau akhiri hidup kami dengan kesudahan yang buruk.",
+          "note": ""
+        },
+        {
+          "arabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ.",
+          "rumi": "Rabbanā ātinā fid-dunyā ḥasanataw wa fil-ākhirati ḥasanataw wa qinā ‘adzāban-nār.",
+          "translation": "Wahai Tuhan kami, kurniakanlah kepada kami kebaikan di dunia dan kebaikan di akhirat, dan peliharalah kami daripada azab neraka.",
+          "note": "Surah al-Baqarah: 201"
+        },
+        {
+          "arabic": "وَصَلَّى اللَّهُ عَلَىٰ سَيِّدِنَا مُحَمَّدٍ وَعَلَىٰ آلِهِ وَصَحْبِهِ وَسَلَّمَ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.",
+          "rumi": "Wa ṣallallāhu ‘alā sayyidinā Muḥammadin wa ‘alā ālihi wa ṣaḥbihi wa sallam, wal-ḥamdu lillāhi rabbil-‘ālamīn.",
+          "translation": "Semoga Allah melimpahkan selawat dan salam ke atas junjungan kami Nabi Muhammad, serta keluarga dan sahabat Baginda. Segala puji bagi Allah, Tuhan sekalian alam.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "doa_04",
+      "code": "DOA 04",
+      "title": "Doa Selepas Solat Keempat",
+      "category": "Doa Selepas Solat",
+      "sandaran": "Susunan doa yang lazim diamalkan. Menghimpunkan ayat al-Quran, doa ma’thur dan doa susunan ulama, dan tidak disandarkan sebagai satu hadis yang lengkap.",
+      "stanzas": [
+        {
+          "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+          "rumi": "Bismillāhir-raḥmānir-raḥīm.",
+          "translation": "Dengan nama Allah, Yang Maha Pemurah lagi Maha Penyayang.",
+          "note": ""
+        },
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، وَالصَّلَاةُ وَالسَّلَامُ عَلَىٰ سَيِّدِنَا مُحَمَّدٍ أَشْرَفِ الْمُرْسَلِينَ، وَعَلَىٰ آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
+          "rumi": "Al-ḥamdu lillāhi rabbil-‘ālamīn, waṣ-ṣalātu was-salāmu ‘alā sayyidinā Muḥammadin asyrafil-mursalīn, wa ‘alā ālihi wa ṣaḥbihi ajma‘īn.",
+          "translation": "Segala puji bagi Allah, Tuhan sekalian alam. Selawat dan salam ke atas junjungan kami Nabi Muhammad, semulia-mulia rasul, serta ke atas keluarga dan sahabat Baginda seluruhnya.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ أَحْيِنَا بِالْإِيمَانِ، وَأَمِتْنَا بِالْإِيمَانِ، وَأَدْخِلْنَا الْجَنَّةَ مَعَ الْإِيمَانِ. اللَّهُمَّ اغْفِرْ لَنَا ذُنُوبَنَا وَلِوَالِدَيْنَا وَارْحَمْهُمَا كَمَا رَبَّيَانَا صَغِيرًا.",
+          "rumi": "Allāhumma aḥyinā bil-īmān, wa amitnā bil-īmān, wa adkhilnal-jannata ma‘al-īmān. Allāhummaghfir lanā dzunūbanā wa liwālidainā warḥamhumā kamā rabbayānā ṣaghīrā.",
+          "translation": "Ya Allah, hidupkanlah kami dengan iman, matikanlah kami dengan iman, dan masukkanlah kami ke dalam syurga bersama iman. Ya Allah, ampunkanlah dosa-dosa kami dan dosa kedua ibu bapa kami. Kasihanilah mereka berdua sebagaimana mereka memelihara dan mendidik kami semasa kecil.",
+          "note": "Lihat Surah al-Isra’: 24"
+        },
+        {
+          "arabic": "اللَّهُمَّ اخْتِمْ لَنَا بِحُسْنِ الْخَاتِمَةِ، وَلَا تَخْتِمْ عَلَيْنَا بِسُوءِ الْخَاتِمَةِ.",
+          "rumi": "Allāhummakhtim lanā biḥusnil-khātimah, wa lā takhtim ‘alainā bisū’il-khātimah.",
+          "translation": "Ya Allah, akhirilah hidup kami dengan kesudahan yang baik, dan janganlah Engkau akhiri hidup kami dengan kesudahan yang buruk.",
+          "note": ""
+        },
+        {
+          "arabic": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً، إِنَّكَ أَنْتَ الْوَهَّابُ.",
+          "rumi": "Rabbanā lā tuzigh qulūbanā ba‘da idz hadaitanā wa hab lanā mil ladunka raḥmah, innaka antal-wahhāb.",
+          "translation": "Wahai Tuhan kami, janganlah Engkau pesongkan hati kami setelah Engkau memberi petunjuk kepada kami, dan kurniakanlah kepada kami rahmat dari sisi-Mu. Sesungguhnya Engkaulah Maha Pemberi.",
+          "note": "Surah Ali ‘Imran: 8"
+        },
+        {
+          "arabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ.",
+          "rumi": "Rabbanā ātinā fid-dunyā ḥasanataw wa fil-ākhirati ḥasanataw wa qinā ‘adzāban-nār.",
+          "translation": "Wahai Tuhan kami, kurniakanlah kepada kami kebaikan di dunia dan kebaikan di akhirat, dan peliharalah kami daripada azab neraka.",
+          "note": "Surah al-Baqarah: 201"
+        },
+        {
+          "arabic": "وَصَلَّى اللَّهُ عَلَىٰ سَيِّدِنَا مُحَمَّدٍ وَعَلَىٰ آلِهِ وَصَحْبِهِ وَسَلَّمَ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.",
+          "rumi": "Wa ṣallallāhu ‘alā sayyidinā Muḥammadin wa ‘alā ālihi wa ṣaḥbihi wa sallam, wal-ḥamdu lillāhi rabbil-‘ālamīn.",
+          "translation": "Semoga Allah melimpahkan selawat dan salam ke atas junjungan kami Nabi Muhammad, serta keluarga dan sahabat Baginda. Segala puji bagi Allah, Tuhan sekalian alam.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "doa_05",
+      "code": "DOA 05",
+      "title": "Doa Selepas Solat Kelima",
+      "category": "Doa Selepas Solat",
+      "sandaran": "Susunan doa yang lazim diamalkan. Menghimpunkan ayat al-Quran, doa ma’thur dan doa susunan ulama, dan tidak disandarkan sebagai satu hadis yang lengkap.",
+      "stanzas": [
+        {
+          "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+          "rumi": "Bismillāhir-raḥmānir-raḥīm.",
+          "translation": "Dengan nama Allah, Yang Maha Pemurah lagi Maha Penyayang.",
+          "note": ""
+        },
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، وَالصَّلَاةُ وَالسَّلَامُ عَلَىٰ أَشْرَفِ الْأَنْبِيَاءِ وَالْمُرْسَلِينَ، وَعَلَىٰ آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
+          "rumi": "Al-ḥamdu lillāhi rabbil-‘ālamīn, waṣ-ṣalātu was-salāmu ‘alā asyrafil-anbiyā’i wal-mursalīn, wa ‘alā ālihi wa ṣaḥbihi ajma‘īn.",
+          "translation": "Segala puji bagi Allah, Tuhan sekalian alam. Selawat dan salam ke atas semulia-mulia para nabi dan rasul, serta ke atas keluarga dan sahabat Baginda seluruhnya.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ إِنَّا نَسْتَحْفِظُكَ وَنَسْتَوْدِعُكَ دِينَنَا وَأَهْلَنَا وَكُلَّ شَيْءٍ أَعْطَيْتَنَا.",
+          "rumi": "Allāhumma innā nastaḥfiẓuka wa nastaudi‘uka dīnanā wa ahlanā wa kulla syai’in a‘ṭaitanā.",
+          "translation": "Ya Allah, kami memohon pemeliharaan-Mu, dan kami serahkan ke dalam jagaan-Mu agama kami, keluarga kami dan segala yang telah Engkau kurniakan kepada kami.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ اجْعَلْنَا وَإِيَّاهُمْ فِي كَنَفِكَ وَأَمَانِكَ وَجِوَارِكَ مِنْ كُلِّ شَيْطَانٍ مَرِيدٍ وَجَبَّارٍ عَنِيدٍ وَذِي عَيْنٍ وَذِي بَغْيٍ وَذِي حَسَدٍ وَذِي كُلِّ شَرٍّ، إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ.",
+          "rumi": "Allāhummaj‘alnā wa iyyāhum fī kanafika wa amānika wa jiwārika min kulli syaiṭānim marīdiw wa jabbārin ‘anīdiw wa dzī ‘ainiw wa dzī baghyiw wa dzī ḥasadiw wa dzī kulli syarr, innaka ‘alā kulli syai’in qadīr.",
+          "translation": "Ya Allah, letakkanlah kami dan mereka dalam naungan, keamanan dan perlindungan-Mu daripada setiap syaitan yang derhaka, orang zalim yang degil, orang yang mempunyai pandangan mata yang jahat, orang yang melampaui batas, orang yang dengki dan setiap yang membawa kejahatan. Sesungguhnya Engkau Maha Berkuasa atas segala sesuatu.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ أَصْلِحْ ذَاتَ بَيْنِنَا وَأَلِّفْ بَيْنَ قُلُوبِنَا وَاهْدِنَا سُبُلَ السَّلَامِ، وَنَجِّنَا مِنَ الظُّلُمَاتِ إِلَى النُّورِ، وَجَنِّبْنَا الْفَوَاحِشَ مَا ظَهَرَ مِنْهَا وَمَا بَطَنَ.",
+          "rumi": "Allāhumma aṣliḥ dzāta baininā wa allif baina qulūbinā wahdinā subulas-salām, wa najjinā minaẓ-ẓulumāti ilan-nūr, wa jannibnal-fawāḥisya mā ẓahara minhā wa mā baṭan.",
+          "translation": "Ya Allah, damaikanlah hubungan sesama kami, satukanlah hati-hati kami, tunjukkanlah kami jalan-jalan keselamatan, selamatkanlah kami daripada kegelapan menuju cahaya, dan jauhkanlah kami daripada perbuatan keji, sama ada yang zahir mahupun yang tersembunyi.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ بَارِكْ لَنَا فِي أَسْمَاعِنَا وَأَبْصَارِنَا وَقُلُوبِنَا وَأَزْوَاجِنَا وَذُرِّيَّاتِنَا، وَتُبْ عَلَيْنَا إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ، وَاجْعَلْنَا شَاكِرِينَ لِنِعْمَتِكَ مُثْنِينَ بِهَا قَابِلِينَ لَهَا وَأَتِمَّهَا عَلَيْنَا.",
+          "rumi": "Allāhumma bārik lanā fī asmā‘inā wa abṣārinā wa qulūbinā wa azwājinā wa dzurriyyātinā, wa tub ‘alainā innaka antat-tawwābur-raḥīm, waj‘alnā syākirīna lini‘matika muthnīna bihā qābilīna lahā wa atimmahā ‘alainā.",
+          "translation": "Ya Allah, berkatilah pendengaran kami, penglihatan kami, hati kami, pasangan kami dan zuriat kami. Terimalah taubat kami, sesungguhnya Engkau Maha Penerima taubat lagi Maha Penyayang. Jadikanlah kami orang yang mensyukuri nikmat-Mu, memuji-Mu kerananya dan menerimanya dengan baik, dan sempurnakanlah nikmat itu ke atas kami.",
+          "note": ""
+        },
+        {
+          "arabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ.",
+          "rumi": "Rabbanā ātinā fid-dunyā ḥasanataw wa fil-ākhirati ḥasanataw wa qinā ‘adzāban-nār.",
+          "translation": "Wahai Tuhan kami, kurniakanlah kepada kami kebaikan di dunia dan kebaikan di akhirat, dan peliharalah kami daripada azab neraka.",
+          "note": "Surah al-Baqarah: 201"
+        },
+        {
+          "arabic": "وَصَلَّى اللَّهُ عَلَىٰ سَيِّدِنَا مُحَمَّدٍ، سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا يَصِفُونَ، وَالسَّلَامُ عَلَى الْمُرْسَلِينَ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.",
+          "rumi": "Wa ṣallallāhu ‘alā sayyidinā Muḥammad, subḥāna rabbika rabbil-‘izzati ‘ammā yaṣifūn, was-salāmu ‘alal-mursalīn, wal-ḥamdu lillāhi rabbil-‘ālamīn.",
+          "translation": "Semoga Allah melimpahkan selawat ke atas junjungan kami Nabi Muhammad. Maha Suci Tuhanmu, Tuhan Yang Maha Mulia, daripada apa yang mereka sifatkan. Sejahtera ke atas para rasul, dan segala puji bagi Allah, Tuhan sekalian alam.",
+          "note": "Surah as-Saffat: 180–182"
+        }
+      ]
+    },
+    {
+      "id": "doa_06",
+      "code": "DOA 06",
+      "title": "Doa Abu Darda",
+      "category": "Doa Perlindungan",
+      "sandaran": "Doa ini diriwayatkan oleh Ibn al-Sunni dan al-Tabarani dengan sanad yang dinilai sangat lemah. Ia boleh diamalkan sebagai doa perlindungan umum, khususnya pada waktu pagi dan petang, tanpa disandarkan secara pasti kepada Nabi SAW.",
+      "stanzas": [
+        {
+          "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+          "rumi": "Bismillāhir-raḥmānir-raḥīm.",
+          "translation": "Dengan nama Allah, Yang Maha Pemurah lagi Maha Penyayang.",
+          "note": ""
+        },
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، وَالصَّلَاةُ وَالسَّلَامُ عَلَىٰ سَيِّدِنَا مُحَمَّدٍ أَشْرَفِ الْأَنْبِيَاءِ وَالْمُرْسَلِينَ، وَعَلَىٰ آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
+          "rumi": "Al-ḥamdu lillāhi rabbil-‘ālamīn, waṣ-ṣalātu was-salāmu ‘alā sayyidinā Muḥammadin asyrafil-anbiyā’i wal-mursalīn, wa ‘alā ālihi wa ṣaḥbihi ajma‘īn.",
+          "translation": "Segala puji bagi Allah, Tuhan sekalian alam. Selawat dan salam ke atas junjungan kami Nabi Muhammad, semulia-mulia nabi dan rasul, serta ke atas keluarga dan sahabat Baginda seluruhnya.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، عَلَيْكَ تَوَكَّلْتُ، وَأَنْتَ رَبُّ الْعَرْشِ الْعَظِيمِ.",
+          "rumi": "Allāhumma anta rabbī lā ilāha illā ant, ‘alaika tawakkalt, wa anta rabbul-‘arsyil-‘aẓīm.",
+          "translation": "Ya Allah, Engkaulah Tuhanku, tiada tuhan selain Engkau. Kepada-Mu aku bertawakal, dan Engkaulah Tuhan yang memiliki ‘Arasy yang agung.",
+          "note": ""
+        },
+        {
+          "arabic": "مَا شَاءَ اللَّهُ كَانَ وَمَا لَمْ يَشَأْ لَمْ يَكُنْ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ، أَعْلَمُ أَنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ، وَأَنَّ اللَّهَ قَدْ أَحَاطَ بِكُلِّ شَيْءٍ عِلْمًا.",
+          "rumi": "Mā syā’allāhu kāna wa mā lam yasya’ lam yakun, lā ḥaula wa lā quwwata illā billāhil-‘aliyyil-‘aẓīm, a‘lamu annallāha ‘alā kulli syai’in qadīr, wa annallāha qad aḥāṭa bikulli syai’in ‘ilmā.",
+          "translation": "Apa yang Allah kehendaki pasti berlaku, dan apa yang tidak dikehendaki-Nya tidak akan berlaku. Tiada daya dan tiada kekuatan melainkan dengan Allah Yang Maha Tinggi lagi Maha Agung. Aku mengetahui bahawa Allah Maha Berkuasa atas segala sesuatu, dan ilmu Allah meliputi segala sesuatu.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ كُلِّ دَابَّةٍ أَنْتَ آخِذٌ بِنَاصِيَتِهَا، إِنَّ رَبِّي عَلَىٰ صِرَاطٍ مُسْتَقِيمٍ.",
+          "rumi": "Allāhumma innī a‘ūdzu bika min syarri nafsī, wa min syarri kulli dābbatin anta ākhidzum bināṣiyatihā, inna rabbī ‘alā ṣirāṭim mustaqīm.",
+          "translation": "Ya Allah, aku berlindung dengan-Mu daripada kejahatan diriku dan daripada kejahatan setiap makhluk melata yang ubun-ubunnya dalam genggaman-Mu. Sesungguhnya Tuhanku berada di atas jalan yang lurus.",
+          "note": ""
+        },
+        {
+          "arabic": "وَصَلَّى اللَّهُ عَلَىٰ سَيِّدِنَا مُحَمَّدٍ وَعَلَىٰ آلِهِ وَصَحْبِهِ وَسَلَّمَ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.",
+          "rumi": "Wa ṣallallāhu ‘alā sayyidinā Muḥammadin wa ‘alā ālihi wa ṣaḥbihi wa sallam, wal-ḥamdu lillāhi rabbil-‘ālamīn.",
+          "translation": "Semoga Allah melimpahkan selawat dan salam ke atas junjungan kami Nabi Muhammad, serta keluarga dan sahabat Baginda. Segala puji bagi Allah, Tuhan sekalian alam.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "doa_07",
+      "code": "DOA 07",
+      "title": "Doa Memohon Perlindungan daripada Wabak Penyakit",
+      "category": "Doa Perlindungan",
+      "sandaran": "Rangkap Allāhumma innī a‘ūdzu bika minal-baraṣ ialah hadis riwayat Abu Dawud (1554) yang dinilai sahih. Bahagian selebihnya ialah doa susunan ulama yang diamalkan ketika wabak.",
+      "stanzas": [
+        {
+          "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+          "rumi": "Bismillāhir-raḥmānir-raḥīm.",
+          "translation": "Dengan nama Allah, Yang Maha Pemurah lagi Maha Penyayang.",
+          "note": ""
+        },
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، وَالصَّلَاةُ وَالسَّلَامُ عَلَىٰ سَيِّدِنَا مُحَمَّدٍ أَشْرَفِ الْأَنْبِيَاءِ وَالْمُرْسَلِينَ، وَعَلَىٰ آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
+          "rumi": "Al-ḥamdu lillāhi rabbil-‘ālamīn, waṣ-ṣalātu was-salāmu ‘alā sayyidinā Muḥammadin asyrafil-anbiyā’i wal-mursalīn, wa ‘alā ālihi wa ṣaḥbihi ajma‘īn.",
+          "translation": "Segala puji bagi Allah, Tuhan sekalian alam. Selawat dan salam ke atas junjungan kami Nabi Muhammad, semulia-mulia nabi dan rasul, serta ke atas keluarga dan sahabat Baginda seluruhnya.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْبَرَصِ وَالْجُنُونِ، وَالْجُذَامِ، وَمِنْ سَيِّئِ الْأَسْقَامِ.",
+          "rumi": "Allāhumma innī a‘ūdzu bika minal-baraṣi wal-junūn, wal-judzām, wa min sayyi’il-asqām.",
+          "translation": "Ya Allah, aku berlindung dengan-Mu daripada penyakit sopak, gila, kusta dan segala penyakit yang buruk.",
+          "note": "Hadis riwayat Abu Dawud 1554 (Sahih)"
+        },
+        {
+          "arabic": "اللَّهُمَّ ادْفَعْ عَنَّا الْبَلَاءَ وَالْغَلَاءَ وَالْوَبَاءَ وَالطَّاعُونَ وَالْفَحْشَاءَ وَالْمُنْكَرَ وَالْبَغْيَ وَالسُّوءَ الْمُخْتَلِفَ وَالشَّدَائِدَ وَالْمِحَنَ، مَا ظَهَرَ مِنْهَا وَمَا بَطَنَ، مِنْ بَلَدِنَا وَقَرْيَتِنَا هَٰذِهِ خَاصَّةً، وَمِنْ بُلْدَانِ الْمُسْلِمِينَ كَافَّةً عَامَّةً، إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ، وَبِالْإِجَابَةِ جَدِيرٌ.",
+          "rumi": "Allāhummadfa‘ ‘annal-balā’a wal-ghalā’a wal-wabā’a waṭ-ṭā‘ūna wal-faḥsyā’a wal-munkara wal-baghya was-sū’al-mukhtalifa wasy-syadā’ida wal-miḥan, mā ẓahara minhā wa mā baṭan, min baladinā wa qaryatinā hādzihi khāṣṣah, wa min buldānil-muslimīna kāffatan ‘āmmah, innaka ‘alā kulli syai’in qadīr, wa bil-ijābati jadīr.",
+          "translation": "Ya Allah, jauhkanlah daripada kami bala bencana, kenaikan harga barang, wabak, taun, perbuatan keji dan mungkar, kezaliman, pelbagai keburukan, kesusahan dan ujian, sama ada yang zahir mahupun yang tersembunyi, daripada negeri dan kampung kami ini khususnya, dan daripada seluruh negeri umat Islam amnya. Sesungguhnya Engkau Maha Berkuasa atas segala sesuatu dan Maha Layak memperkenankan doa.",
+          "note": ""
+        },
+        {
+          "arabic": "تَحَصَّنَّا بِذِي الْعِزَّةِ وَالْجَبَرُوتِ، وَاعْتَصَمْنَا بِرَبِّ الْمَلَكُوتِ، وَتَوَكَّلْنَا عَلَى الْحَيِّ الَّذِي لَا يَمُوتُ.",
+          "rumi": "Taḥaṣṣannā bidzil-‘izzati wal-jabarūt, wa‘taṣamnā birabbil-malakūt, wa tawakkalnā ‘alal-ḥayyillazī lā yamūt.",
+          "translation": "Kami membentengi diri dengan Tuhan Yang Memiliki kemuliaan dan kekuasaan, kami berpegang teguh kepada Tuhan Yang Memiliki kerajaan, dan kami bertawakal kepada Tuhan Yang Maha Hidup, yang tidak akan mati.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ اصْرِفْ عَنَّا هَٰذَا الْوَبَاءَ، وَقِنَا شَرَّ الرَّدَىٰ، وَنَجِّنَا مِنَ الطَّعْنِ وَالطَّاعُونِ وَالْبَلَاءِ بِلُطْفِكَ يَا لَطِيفُ، يَا خَبِيرُ، إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ.",
+          "rumi": "Allāhummaṣrif ‘annā hādzal-wabā’, wa qinā syarrar-radā, wa najjinā minaṭ-ṭa‘ni waṭ-ṭā‘ūni wal-balā’i biluṭfika yā laṭīf, yā khabīr, innaka ‘alā kulli syai’in qadīr.",
+          "translation": "Ya Allah, jauhkanlah wabak ini daripada kami, peliharalah kami daripada bencana kebinasaan, dan selamatkanlah kami daripada penyakit yang menular, taun dan bala, dengan kelembutan-Mu, wahai Yang Maha Lembut, wahai Yang Maha Mengetahui. Sesungguhnya Engkau Maha Berkuasa atas segala sesuatu.",
+          "note": ""
+        },
+        {
+          "arabic": "وَصَلَّى اللَّهُ عَلَىٰ سَيِّدِنَا مُحَمَّدٍ وَعَلَىٰ آلِهِ وَصَحْبِهِ وَسَلَّمَ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.",
+          "rumi": "Wa ṣallallāhu ‘alā sayyidinā Muḥammadin wa ‘alā ālihi wa ṣaḥbihi wa sallam, wal-ḥamdu lillāhi rabbil-‘ālamīn.",
+          "translation": "Semoga Allah melimpahkan selawat dan salam ke atas junjungan kami Nabi Muhammad, serta keluarga dan sahabat Baginda. Segala puji bagi Allah, Tuhan sekalian alam.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "doa_08",
+      "code": "DOA 08",
+      "title": "Doa Memohon Kemenangan Umat Islam di Palestin dan Negara Islam Lain",
+      "category": "Doa Umat Islam",
+      "sandaran": "Doa ini ialah susunan doa yang lazim dibaca untuk umat Islam yang ditindas. Ia menghimpunkan beberapa ayat al-Quran dan lafaz doa ma’thur.",
+      "stanzas": [
+        {
+          "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+          "rumi": "Bismillāhir-raḥmānir-raḥīm.",
+          "translation": "Dengan nama Allah, Yang Maha Pemurah lagi Maha Penyayang.",
+          "note": ""
+        },
+        {
+          "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، وَالصَّلَاةُ وَالسَّلَامُ عَلَىٰ سَيِّدِنَا مُحَمَّدٍ أَشْرَفِ الْأَنْبِيَاءِ وَالْمُرْسَلِينَ، وَعَلَىٰ آلِهِ وَصَحْبِهِ أَجْمَعِينَ.",
+          "rumi": "Al-ḥamdu lillāhi rabbil-‘ālamīn, waṣ-ṣalātu was-salāmu ‘alā sayyidinā Muḥammadin asyrafil-anbiyā’i wal-mursalīn, wa ‘alā ālihi wa ṣaḥbihi ajma‘īn.",
+          "translation": "Segala puji bagi Allah, Tuhan sekalian alam. Selawat dan salam ke atas junjungan kami Nabi Muhammad, semulia-mulia nabi dan rasul, serta ke atas keluarga dan sahabat Baginda seluruhnya.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ أَعِزَّ الْإِسْلَامَ وَالْمُسْلِمِينَ، وَأَذِلَّ الشِّرْكَ وَالْمُشْرِكِينَ، وَالنِّفَاقَ وَالْمُنَافِقِينَ، وَالظُّلْمَ وَالظَّالِمِينَ، وَدَمِّرْ أَعْدَاءَ الدِّينِ.",
+          "rumi": "Allāhumma a‘izzal-islāma wal-muslimīn, wa adzillasy-syirka wal-musyrikīn, wan-nifāqa wal-munāfiqīn, waẓ-ẓulma waẓ-ẓālimīn, wa dammir a‘dā’ad-dīn.",
+          "translation": "Ya Allah, muliakanlah Islam dan kaum Muslimin, hinakanlah syirik dan kaum musyrikin, kemunafikan dan kaum munafikin, kezaliman dan orang-orang zalim, dan binasakanlah musuh-musuh agama.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ إِنَّا نَجْعَلُكَ فِي نُحُورِ أَعْدَائِنَا وَنَعُوذُ بِكَ مِنْ شُرُورِهِمْ. اللَّهُمَّ رُدَّ كَيْدَهُمْ عَلَىٰ نُحُورِهِمْ.",
+          "rumi": "Allāhumma innā naj‘aluka fī nuḥūri a‘dā’inā wa na‘ūdzu bika min syurūrihim. Allāhumma rudda kaidahum ‘alā nuḥūrihim.",
+          "translation": "Ya Allah, kami menjadikan Engkau pelindung kami dalam menghadapi musuh-musuh kami, dan kami berlindung dengan-Mu daripada kejahatan mereka. Ya Allah, kembalikanlah tipu daya mereka kepada diri mereka sendiri.",
+          "note": ""
+        },
+        {
+          "arabic": "اللَّهُمَّ بَدِّدْ شَمْلَهُمْ وَفَرِّقْ جَمْعَهُمْ وَشَتِّتْ كَلِمَتَهُمْ وَزَلْزِلْ أَقْدَامَهُمْ وَقَلِّلْ عَدَدَهُمْ وَسِلَاحَهُمْ وَسَلِّطْ عَلَيْهِمْ كَلْبًا مِنْ كِلَابِكَ.",
+          "rumi": "Allāhumma baddid syamlahum wa farriq jam‘ahum wa syattit kalimatahum wa zalzil aqdāmahum wa qallil ‘adadahum wa silāḥahum wa salliṭ ‘alaihim kalbam min kilābik.",
+          "translation": "Ya Allah, cerai-beraikanlah kesatuan mereka, pecah-belahkanlah himpunan mereka, porak-perandakanlah kata sepakat mereka, goyahkanlah pendirian mereka, kurangkanlah bilangan dan senjata mereka, dan lepaskanlah ke atas mereka seekor anjing daripada anjing-anjing-Mu.",
+          "note": "Lafaz terakhir diambil daripada doa Nabi SAW terhadap ‘Utbah bin Abi Lahab yang diriwayatkan oleh al-Hakim (3984) dan al-Baihaqi (622). “Anjing” di sini difahami sebagai binatang buas."
+        },
+        {
+          "arabic": "اللَّهُمَّ انْصُرْ إِخْوَانَنَا الْمُجَاهِدِينَ وَالْمُسْتَضْعَفِينَ فِي فِلَسْطِينَ، وَفِي غَزَّةَ، وَفِي الْعِرَاقِ، وَفِي سُورِيَا، وَفِي كَشْمِيرَ، وَفِي كُلِّ مَكَانٍ. اللَّهُمَّ قَوِّ عَزَائِمَهُمْ، وَاجْمَعْ كَلِمَتَهُمْ، وَثَبِّتْ أَقْدَامَهُمْ، وَانْصُرْهُمْ عَلَىٰ أَعْدَائِهِمْ.",
+          "rumi": "Allāhummanṣur ikhwānanal-mujāhidīna wal-mustaḍ‘afīna fī Falisṭīn, wa fī Ghazzah, wa fil-‘Irāq, wa fī Sūriyā, wa fī Kasymīr, wa fī kulli makān. Allāhumma qawwi ‘azā’imahum, wajma‘ kalimatahum, wa thabbit aqdāmahum, wanṣurhum ‘alā a‘dā’ihim.",
+          "translation": "Ya Allah, tolonglah saudara-saudara kami yang berjuang dan yang tertindas di Palestin, di Gaza, di Iraq, di Syria, di Kashmir dan di setiap tempat. Ya Allah, kuatkanlah azam mereka, satukanlah suara mereka, teguhkanlah pendirian mereka dan menangkanlah mereka ke atas musuh-musuh mereka.",
+          "note": "Nama tempat boleh disesuaikan mengikut keadaan semasa."
+        },
+        {
+          "arabic": "رَبَّنَا ظَلَمْنَا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ.",
+          "rumi": "Rabbanā ẓalamnā anfusanā wa il lam taghfir lanā wa tarḥamnā lanakūnanna minal-khāsirīn.",
+          "translation": "Wahai Tuhan kami, kami telah menganiaya diri kami sendiri. Jika Engkau tidak mengampunkan kami dan tidak merahmati kami, nescaya kami termasuk dalam golongan orang yang rugi.",
+          "note": "Surah al-A‘raf: 23"
+        },
+        {
+          "arabic": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً، إِنَّكَ أَنْتَ الْوَهَّابُ.",
+          "rumi": "Rabbanā lā tuzigh qulūbanā ba‘da idz hadaitanā wa hab lanā mil ladunka raḥmah, innaka antal-wahhāb.",
+          "translation": "Wahai Tuhan kami, janganlah Engkau pesongkan hati kami setelah Engkau memberi petunjuk kepada kami, dan kurniakanlah kepada kami rahmat dari sisi-Mu. Sesungguhnya Engkaulah Maha Pemberi.",
+          "note": "Surah Ali ‘Imran: 8"
+        },
+        {
+          "arabic": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا.",
+          "rumi": "Rabbanā hab lanā min azwājinā wa dzurriyyātinā qurrata a‘yuniw waj‘alnā lil-muttaqīna imāmā.",
+          "translation": "Wahai Tuhan kami, kurniakanlah kepada kami pasangan dan zuriat yang menyejukkan mata, dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.",
+          "note": "Surah al-Furqan: 74"
+        },
+        {
+          "arabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ.",
+          "rumi": "Rabbanā ātinā fid-dunyā ḥasanataw wa fil-ākhirati ḥasanataw wa qinā ‘adzāban-nār.",
+          "translation": "Wahai Tuhan kami, kurniakanlah kepada kami kebaikan di dunia dan kebaikan di akhirat, dan peliharalah kami daripada azab neraka.",
+          "note": "Surah al-Baqarah: 201"
+        },
+        {
+          "arabic": "وَصَلَّى اللَّهُ عَلَىٰ سَيِّدِنَا مُحَمَّدٍ وَعَلَىٰ آلِهِ وَصَحْبِهِ أَجْمَعِينَ، وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ.",
+          "rumi": "Wa ṣallallāhu ‘alā sayyidinā Muḥammadin wa ‘alā ālihi wa ṣaḥbihi ajma‘īn, wal-ḥamdu lillāhi rabbil-‘ālamīn.",
+          "translation": "Semoga Allah melimpahkan selawat dan salam ke atas junjungan kami Nabi Muhammad, serta keluarga dan sahabat Baginda seluruhnya. Segala puji bagi Allah, Tuhan sekalian alam.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "doa_ringkas_muaz",
+      "code": "TAMBAHAN",
+      "title": "Doa Ringkas Memohon Pertolongan untuk Beribadah",
+      "category": "Doa Ringkas",
+      "sandaran": "Dalam pesanan Nabi SAW kepada Muaz bin Jabal RA, Baginda berpesan agar doa ini tidak ditinggalkan pada penghujung setiap solat. (Sunan Abi Dawud 1522 — Sahih)",
+      "stanzas": [
+        {
+          "arabic": "اللَّهُمَّ أَعِنِّي عَلَىٰ ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+          "rumi": "Allāhumma a‘innī ‘alā dzikrika wa syukrika wa ḥusni ‘ibādatik.",
+          "translation": "Ya Allah, bantulah aku untuk mengingati-Mu, bersyukur kepada-Mu dan beribadah kepada-Mu dengan baik.",
+          "note": "Doa yang pendek boleh menjadi permohonan yang sangat dekat dengan kehidupan: kita memohon bantuan untuk terus taat, bukan bergantung pada kemampuan diri semata-mata."
+        }
+      ]
+    },
+    {
+      "id": "doa_penutup_ilmu",
+      "code": "PENUTUP",
+      "title": "Doa Penutup — Ilmu yang Membawa Manfaat",
+      "category": "Doa Penutup",
+      "sandaran": "Doa penutup panduan Wirid & Doa Selepas Solat memohon ilmu yang bermanfaat, petunjuk, rahmat, dan keampunan.",
+      "stanzas": [
+        {
+          "arabic": "اللَّهُمَّ انْفَعْنَا بِمَا عَلَّمْتَنَا، وَعَلِّمْنَا مَا يَنْفَعُنَا، وَزِدْنَا عِلْمًا، وَاجْعَلْ عِلْمَنَا هُدًى وَرَحْمَةً، وَاغْفِرْ لَنَا زَلَّتَنَا وَخَطَايَانَا",
+          "rumi": "Allāhummanfa‘nā bimā ‘allamtanā wa ‘allimnā mā yanfa‘unā wa zidnā ‘ilmā, waj‘al ‘ilmanā hudaw wa raḥmah, waghfir lanā zallatanā wa khaṭāyānā.",
+          "translation": "Ya Allah, manfaatkanlah kami dengan apa yang Engkau ajarkan kepada kami, ajarkanlah kami apa yang bermanfaat bagi kami, tambahkanlah kami ilmu, jadikanlah ilmu kami petunjuk dan rahmat, dan ampunilah kesalahan serta dosa-dosa kami.",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

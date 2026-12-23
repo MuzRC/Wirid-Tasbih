@@ -1,0 +1,147 @@
+{
+  "rumiTable": [
+    {
+      "arabic": "ث",
+      "rumi": "th",
+      "example": "wa thabbit"
+    },
+    {
+      "arabic": "ح",
+      "rumi": "ḥ",
+      "example": "ar-raḥīm"
+    },
+    {
+      "arabic": "خ",
+      "rumi": "kh",
+      "example": "al-khair"
+    },
+    {
+      "arabic": "ذ",
+      "rumi": "dz",
+      "example": "dzunūbanā"
+    },
+    {
+      "arabic": "ش",
+      "rumi": "sy",
+      "example": "syai’in"
+    },
+    {
+      "arabic": "ص",
+      "rumi": "ṣ",
+      "example": "aṣ-ṣalāh"
+    },
+    {
+      "arabic": "ض",
+      "rumi": "ḍ",
+      "example": "aḍ-ḍāllīn"
+    },
+    {
+      "arabic": "ط",
+      "rumi": "ṭ",
+      "example": "aṣ-ṣirāṭ"
+    },
+    {
+      "arabic": "ظ",
+      "rumi": "ẓ",
+      "example": "al-‘aẓīm"
+    },
+    {
+      "arabic": "ع",
+      "rumi": "‘",
+      "example": "al-‘ālamīn"
+    },
+    {
+      "arabic": "غ",
+      "rumi": "gh",
+      "example": "al-maghḍūb"
+    },
+    {
+      "arabic": "ق",
+      "rumi": "q",
+      "example": "qadīr"
+    },
+    {
+      "arabic": "ء",
+      "rumi": "’",
+      "example": "syai’in"
+    },
+    {
+      "arabic": "ـَا ـِي ـُو",
+      "rumi": "ā  ī  ū",
+      "example": "panjang: ‘alīm, ghafūr"
+    },
+    {
+      "arabic": "ـَيْ ـَوْ",
+      "rumi": "ai  au",
+      "example": "diftong: ‘alaihim, yaumi"
+    }
+  ],
+  "rumiNotes": [
+    "Tanda sempang menyambung perkataan yang dibaca bersambung: rabbil-‘ālamīn.",
+    "Idgham ditulis seperti disebut: ḥasanataw wa, mil ladunka.",
+    "Waqaf pada koma dan noktah: baris akhir digugurkan, contohnya lah, qadīr. Dalam ayat al-Quran, hentian mengikut tanda waqaf mushaf.",
+    "Huruf besar hanya pada awal ayat, pada Allāh, Allāhu dan Allāhumma, serta nama khas.",
+    "Rumi ialah alat bantu bacaan. Sebutan huruf dan hukum tajwid sebaiknya terus dipelajari melalui pendengaran audio dan bimbingan guru."
+  ],
+  "sections": [
+    {
+      "id": "adab_berdoa",
+      "title": "Berdoa dengan Tenang dan Beradab",
+      "paragraphs": [
+        "Mulakan dengan memuji Allah dan berselawat kepada Nabi Muhammad SAW, kemudian mohonlah keampunan dan kebaikan yang dihajati. (Sunan Abi Dawud 1481)",
+        "Hadirkan makna: baca perlahan-lahan. Apabila memohon keampunan, ingat kesalahan yang ingin ditinggalkan. Apabila bersyukur, ingat nikmat yang sedang dikecapi.",
+        "Hormati orang di sekeliling: jaga suara supaya tidak mengganggu orang yang masih bersolat. Dalam mazhab Syafi‘e, zikir dan doa disunatkan secara perlahan, kecuali apabila imam bertujuan mengajar makmum.",
+        "Jadikan doa permulaan usaha: selepas berdoa, teruskan ikhtiar yang baik. Doa memohon ilmu diiringi usaha belajar; doa untuk ibu bapa diiringi kasih sayang dan bakti kepada mereka."
+      ]
+    },
+    {
+      "id": "asal_usul_wirid",
+      "title": "Asal Usul Susunan Wirid Selepas Solat",
+      "paragraphs": [
+        "Susunan 26 bacaan wirid selepas solat ini lazim dikenali di alam Melayu sebagai al-Awrad al-Qusyasyiyyah atau al-Awrad al-Madaniyyah, iaitu wirid ahli Madinah.",
+        "Dihimpunkan di Madinah: susunan ini dinisbahkan kepada Syeikh Safiyuddin Ahmad bin Muhammad al-Qusyasyi (991–1071H / 1583–1661M), ulama fiqh dan tasawuf di Madinah, yang menghimpunkan ayat al-Quran dan zikir yang warid daripada Nabi SAW.",
+        "Sampai ke Nusantara: tersebar ke alam Melayu melalui murid beliau, Syeikh Abdul Rauf bin Ali al-Fansuri al-Singkili (1024–1104H), dan diwarisi dalam kitab-kitab Jawi seperti Hidayah al-Salikin karya Syeikh Abdul Samad al-Falimbani serta Bekalan Akhirat karya Syeikh Ahmad Fahmi Zamzam al-Banjari.",
+        "Apa maknanya bagi kita: wirid ini warisan ilmu yang bersambung turun-temurun, boleh dibaca penuh atau diringkaskan (17 bacaan bertanda RINGKAS), dan bukan syarat sah solat."
+      ]
+    },
+    {
+      "id": "nota_penulis",
+      "title": "Nota Penulis & Amanah Hak Cipta",
+      "paragraphs": [
+        "Kandungan Wirid & Doa Selepas Solat (Edisi 2026) dalam aplikasi ini bersumberkan panduan yang disusun oleh Muhamad Naim Abd Manaf dan diterbitkan oleh AkuIslam (akuislam.com).",
+        "Terjemahan ayat al-Quran berdasarkan Tafsir Pimpinan Ar-Rahman kepada Pengertian al-Qur’an.",
+        "Selaras dengan amanah penulis, bahan panduan ini adalah untuk tujuan pendidikan dan manfaat peribadi sahaja, dan tidak dibenarkan dijadikan barang dagangan, bahan jualan, atau tujuan komersial."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Perlukah membaca kesemua 26 wirid dan 8 doa?",
+      "answer": "Tidak. Himpunan ini ialah rujukan amalan; anda boleh memilih bacaan yang sesuai atau menggunakan penapis RINGKAS (17 bacaan) jika masa terhad. Zikir dan doa selepas solat ialah amalan yang digalakkan, bukan rukun solat."
+    },
+    {
+      "question": "Bolehkah berdoa dalam Bahasa Melayu?",
+      "answer": "Selepas selesai solat, anda boleh memohon kepada Allah dengan bahasa yang difahami. Bacaan Arab disertakan bersama maksud supaya setiap permohonan dapat dihayati."
+    },
+    {
+      "question": "Perlukah menguatkan suara ketika berzikir dan berdoa?",
+      "answer": "Tidak semestinya. Dalam mazhab Syafi‘e, zikir dan doa disunatkan secara perlahan, kecuali bagi tujuan mengajar. Jaga keselesaan jemaah sekeliling, terutama yang masih bersolat."
+    },
+    {
+      "question": "Adakah bacaan Rumi menjamin sebutan tepat?",
+      "answer": "Rumi hanyalah alat bantu. Sebutan makhraj huruf, panjang pendek dan hukum tajwid lebih baik dipelajari melalui pendengaran dan bimbingan guru."
+    },
+    {
+      "question": "Mengapa sebahagian doa tidak disandarkan sebagai satu hadis penuh?",
+      "answer": "Sebahagian doa ialah susunan ulama yang menghimpunkan ayat al-Quran dan doa ma’thur. Maknanya baik dan boleh diamalkan, manakala catatan sandaran dinyatakan pada doa yang berkaitan."
+    }
+  ],
+  "credits": {
+    "title": "Wirid & Doa Selepas Solat",
+    "edition": "Edisi 2026",
+    "author": "Muhamad Naim Abd Manaf",
+    "source": "akuislam.com",
+    "shortDescription": "Himpunan 26 wirid selepas solat, 8 doa pilihan, doa ringkas tambahan, dan panduan amalan harian.",
+    "usageNote": "Untuk kegunaan peribadi dan pendidikan sahaja, bukan komersial. Audio bacaan rujukan boleh didengar di akuislam.com."
+  }
+}

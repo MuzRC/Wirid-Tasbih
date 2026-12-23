@@ -38,11 +38,12 @@ SEMAKAN ARAHAN #8 (AUTO-UPDATE MANUAL)
 - Baki Pelaksanaan: Fasa 10 (sambungkan butang Semak Kemas Kini Manual di tab Tetapan & penjejak foreground dalam MainActivity.kt).
 
 ========================================================================
-SEMAKAN KESELAMATAN & KUALITI (FASA 1 - FASA 5)
+SEMAKAN KESELAMATAN & KUALITI (FASA 1 - FASA 6)
 ========================================================================
 1. Tiada sebarang API key, token, kata laluan, atau data sulit dalam kod sumber atau fail JSON aset.
-2. Semua 26 teks Arab Wirid Selepas Solat telah disemak secara manual daripada kesilapan OCR PDF (termasuk Surah al-Falaq, Ali 'Imran: 27, al-Fatihah, Ayat Kursi) dan disahkan 100% glif disokong oleh fon Noto Naskh Arabic yang disimpan dalam APK (sifar kotak kosong).
-3. Pemuat aset (ContentRepository.kt) menggunakan org.json natif tanpa kebergantungan luaran tambahan serta mempunyai kawalan ralat & cache memori.
+2. Semua 10 doa (Doa 01-08 berangkap + Doa Ringkas Muaz bin Jabal RA + Doa Penutup) dibersihkan sepenuhnya daripada ralat ligatur OCR PDF dan disahkan 100% glif disokong oleh fon Noto Naskh Arabic terbina dalam (sifar kotak kosong).
+3. Skema doa_pilihan.json dan panduan_rujukan.json disahkan sepadan 100% dengan pemuat ContentRepository.kt (Fasa 5) tanpa perlu ubah fail fasa terdahulu.
+4. Kredit penyusun (Muhamad Naim Abd Manaf / akuislam.com) dan amanah kegunaan peribadi dimasukkan dalam panduan_rujukan.json.
 
 ========================================================================
 PELAN 10 FASA & STATUS KERJA
@@ -54,14 +55,14 @@ PELAN 10 FASA & STATUS KERJA
 - Fasa 2: AndroidManifest.xml, network_security_config.xml, file_paths.xml, strings.xml, themes.xml, ikon pelancar adaptif + sandaran PNG, fon Noto Naskh Arabic (Regular & Bold), dan ArabicTypography.kt.
 - Fasa 3: Model & repositori storan offline, 9 skema warna Material 3 + warna semantik, bentuk moden, dan tema langsung Sistem/Cerah/Gelap/AMOLED.
 - Fasa 4: Enjin Auto-Update latar belakang tahan skrin off + SHA-256 + auto-install tanpa freeze dan aliran kebenaran awal Lokasi & Notifikasi.
-- Fasa 5: Data lengkap 26 Wirid Selepas Solat (wirid_selepas_solat.json: 26 bacaan, 17 bertanda RINGKAS, teks Arab berbaris sahih & disahkan glif, Rumi, Terjemahan, bacaan Imam Wirid 20, nota kelebihan, pautan Tasbih), model data (ContentModels.kt), dan pemuat aset offline (ContentRepository.kt) + kemaskini handoff.txt.
+- Fasa 5: Data lengkap 26 Wirid Selepas Solat (wirid_selepas_solat.json), ContentModels.kt, dan ContentRepository.kt.
+- Fasa 6: Data lengkap Doa Pilihan 01-08 berangkap + Doa Ringkas Tambahan + Doa Penutup (doa_pilihan.json) serta Panduan Rujukan (panduan_rujukan.json: Jadual Bacaan Rumi, Adab Berdoa, Asal Usul Wirid, Soalan Lazim, Nota Penulis & Kredit akuislam.com) + kemaskini handoff.txt.
 
 [SEDANG DILAKSANAKAN]
-- Menunggu arahan pengguna untuk meneruskan ke Fasa 6 (Data JSON Doa Pilihan 01-08 + Tambahan + Penutup & Panduan Rujukan).
+- Menunggu arahan pengguna untuk meneruskan ke Fasa 7 (UI Tab Wirid, Skrin Doa Pilihan, Skrin Panduan & Panel Kawalan Saiz/Tunjuk-Sembunyi Teks).
 
 [DALAM PERANCANGAN]
-- Fasa 6: Data JSON Doa Pilihan (01-08 berangkap + Doa Ringkas + Doa Penutup) & Panduan Rujukan (Panduan Rumi, Adab, Asal Usul, Soalan Lazim, Kredit).
-- Fasa 7: UI Tab Wirid (penapis Penuh/Ringkas, RTL kemas, kawalan saiz teks & suis tunjuk/sembunyi Arab/Rumi/Terjemahan), skrin Doa & Panduan.
+- Fasa 7: UI Tab Wirid (penapis Penuh/Ringkas, RTL kemas, kawalan saiz teks & suis tunjuk/sembunyi Arab/Jawi, Rumi, Terjemahan), skrin Doa & Panduan.
 - Fasa 8: Modul Tasbih Digital (Canvas progress ring, target 33/99/100/bebas, haptic, bunyi klik, keep screen on, pautan dari Wirid 21/23/25).
 - Fasa 9: Enjin & UI Kompas Kiblat Tepat (Sensor Fusion, GeomagneticField, uT + amaran gangguan + kalibrasi angka 8, GPS Live + cache berlabel).
 - Fasa 10: Tab Tetapan (tukar tema/warna live, butang Semak Kemas Kini Manual), MainActivity.kt & integrasi penuh 4 tab (commit & push akhir tanpa [skip ci] untuk bina APK pertama).
@@ -123,4 +124,9 @@ Fasa 5 (2026-12-23):
 - [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/data/content/ContentModels.kt
 - [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/data/content/ContentRepository.kt
 - [DIUBAH]   handoff.txt
-(Tiada fail dipadam atau dijana semula dari Fasa 1 - Fasa 4.)
+
+Fasa 6 (2026-12-23):
+- [DITAMBAH] app/src/main/assets/doa_pilihan.json
+- [DITAMBAH] app/src/main/assets/panduan_rujukan.json
+- [DIUBAH]   handoff.txt
+(Tiada fail dipadam atau dijana semula dari Fasa 1 - Fasa 5.)
