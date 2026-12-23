@@ -34,15 +34,20 @@ SEMAKAN ARAHAN #8 (AUTO-UPDATE MANUAL)
 - Fasa 1 (Siap): Infrastruktur version.json (downloadUrl + sha256) dalam build.yml dan BuildConfig.UPDATE_MANIFEST_URL dalam app/build.gradle.kts.
 - Fasa 2 (Siap): Permission lengkap (INTERNET, POST_NOTIFICATIONS, REQUEST_INSTALL_PACKAGES, WAKE_LOCK, FOREGROUND_SERVICE, FOREGROUND_SERVICE_DATA_SYNC), AppUpdateDownloadService (dataSync, exported=false), dan FileProvider terhad kepada cache/updates/.
 - Fasa 3 (Siap): Storan offline (onboardingCompleted, tetapan tema/bacaan/tasbih, cache lokasi selamat).
-- Baki Pelaksanaan: Fasa 4 (kod AppUpdateDownloadService tahan skrin off + semakan SHA-256 + pemasang APK tanpa freeze) dan Fasa 10 (butang Semak Kemas Kini Manual di tab Tetapan).
+- Fasa 4 (Siap): Enjin penuh kemas kini (UpdateModels.kt, UpdateChecker.kt, ApkInstaller.kt, AppUpdateDownloadService.kt) siap dengan:
+  * Muat turun berterusan walau skrin off (Foreground Service dataSync + PARTIAL_WAKE_LOCK bertamat masa + kemajuan notifikasi ditapis).
+  * Pengesahan HTTPS + senarai putih hos GitHub pada setiap hop redirect + semakan SHA-256 sebelum pasang.
+  * Auto-pasang tanpa freeze (pembersihan servis sebelum/berasingan, MainHandler jeda selamat, semakan canRequestPackageInstalls, notifikasi boleh diketik jika skrin off/latar belakang, serta laluan selamat cache/updates/).
+- Baki Pelaksanaan: Fasa 10 (sambungkan butang Semak Kemas Kini Manual di tab Tetapan & penjejak foreground dalam MainActivity.kt).
 
 ========================================================================
-SEMAKAN KESELAMATAN (FASA 1 - FASA 3)
+SEMAKAN KESELAMATAN (FASA 1 - FASA 4)
 ========================================================================
 1. Tiada sebarang API key, token, kata laluan, atau data sulit dalam kod sumber.
-2. Storan SharedPreferences menggunakan Context.MODE_PRIVATE dan mengesahkan julat koordinat GPS sebelum disimpan (menolak NaN/Infinity/0,0/luar julat).
-3. Input zikir tersuai dihadkan panjangnya dan disanitasi sebelum disimpan ke JSON tempatan.
-4. Tiada lokasi bandar lalai (default) disimpan secara senyap dalam storan awal.
+2. Semua sambungan muat turun & semakan manifest wajib HTTPS ke hos GitHub yang disenarai putih sahaja (setiap redirect disemak).
+3. Nama fail APK disanitasi dan laluan kanonik disahkan berada dalam cache/updates/ sahaja (elak path traversal).
+4. Integriti APK disahkan dengan SHA-256 sebelum fail sementara (.part) ditukar kepada fail akhir.
+5. WakeLock dihadkan masa maksimum (15 minit) dan sentiasa dilepaskan dalam blok finally/onDestroy.
 
 ========================================================================
 PELAN 10 FASA & STATUS KERJA
@@ -52,13 +57,13 @@ PELAN 10 FASA & STATUS KERJA
 - Semakan build (3).yml & PDF panduan wirid-doa-selepas-solat-akuislam-2.0.pdf.
 - Fasa 1: Asas Gradle, .gitignore keselamatan, ProGuard/R8, dan .github/workflows/build.yml (1 Universal APK).
 - Fasa 2: AndroidManifest.xml, network_security_config.xml, file_paths.xml, strings.xml, themes.xml, ikon pelancar adaptif + sandaran PNG, fon Noto Naskh Arabic (Regular & Bold), dan ArabicTypography.kt.
-- Fasa 3: Model & repositori storan offline (AppPreferencesModels.kt, AppPreferencesRepository.kt), 9 skema warna Material 3 + warna semantik (ColorPalettes.kt), bentuk moden (AppShapes.kt), dan tema langsung Sistem/Cerah/Gelap/AMOLED (WiridTasbihTheme.kt) + kemaskini handoff.txt.
+- Fasa 3: Model & repositori storan offline, 9 skema warna Material 3 + warna semantik, bentuk moden, dan tema langsung Sistem/Cerah/Gelap/AMOLED.
+- Fasa 4: Enjin Auto-Update latar belakang tahan skrin off + SHA-256 + auto-install tanpa freeze (UpdateModels.kt, UpdateChecker.kt, ApkInstaller.kt, AppUpdateDownloadService.kt) dan aliran kebenaran awal Lokasi & Notifikasi (PermissionHelper.kt, PermissionOnboardingScreen.kt) + kemaskini handoff.txt.
 
 [SEDANG DILAKSANAKAN]
-- Menunggu arahan pengguna untuk meneruskan ke Fasa 4 (Enjin Auto-Update Latar Belakang & Skrin Permission Awal).
+- Menunggu arahan pengguna untuk meneruskan ke Fasa 5 (Data JSON Wirid Selepas Solat 01-26 lengkap + model & pemuat aset).
 
 [DALAM PERANCANGAN]
-- Fasa 4: Enjin Auto-Update latar belakang (Arahan #8: tahan skrin off + SHA-256 + auto-install tanpa freeze) & skrin permission awal (Lokasi & Notifikasi).
 - Fasa 5: Data JSON Wirid Selepas Solat (01-26 lengkap, teks Arab berbaris disemak sahih, Rumi, Terjemahan, tag RINGKAS) + model & pemuat aset.
 - Fasa 6: Data JSON Doa Pilihan (01-08 berangkap + Doa Ringkas + Doa Penutup) & Panduan Rujukan (Panduan Rumi, Adab, Asal Usul, Soalan Lazim, Kredit).
 - Fasa 7: UI Tab Wirid (penapis Penuh/Ringkas, RTL kemas, kawalan saiz teks & suis tunjuk/sembunyi Arab/Rumi/Terjemahan), skrin Doa & Panduan.
@@ -108,4 +113,13 @@ Fasa 3 (2026-12-23):
 - [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/ui/theme/AppShapes.kt
 - [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/ui/theme/WiridTasbihTheme.kt
 - [DIUBAH]   handoff.txt
-(Tiada fail dipadam atau dijana semula dari Fasa 1 & Fasa 2.)
+
+Fasa 4 (2026-12-23):
+- [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/update/UpdateModels.kt
+- [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/update/UpdateChecker.kt
+- [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/update/ApkInstaller.kt
+- [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/update/AppUpdateDownloadService.kt
+- [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/ui/permissions/PermissionHelper.kt
+- [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/ui/permissions/PermissionOnboardingScreen.kt
+- [DIUBAH]   handoff.txt
+(Tiada fail dipadam atau dijana semula dari Fasa 1 - Fasa 3.)
