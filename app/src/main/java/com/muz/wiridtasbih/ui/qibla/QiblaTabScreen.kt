@@ -848,9 +848,11 @@ private fun CalibrationGuideDialog(
                 }
 
                 Text(
-                    text = "1. Pegang telefon dan gerakkan perlahan-lahan membentuk angka 8 (∞) sebanyak 3 hingga 4 kali sambil memutar pergelangan tangan.
-2. Tanggalkan sarung telefon bermagnet atau jauhkan daripada besi, pembesar suara, dan kabel elektrik.
-3. Julat medan magnet normal Bumi ialah 25–65 µT.",
+                    text = buildString {
+                        appendLine("1. Pegang telefon dan gerakkan perlahan-lahan membentuk angka 8 (∞) sebanyak 3 hingga 4 kali sambil memutar pergelangan tangan.")
+                        appendLine("2. Tanggalkan sarung telefon bermagnet atau jauhkan daripada besi, pembesar suara, dan kabel elektrik.")
+                        append("3. Julat medan magnet normal Bumi ialah 25–65 µT.")
+                    },
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurface
                 )

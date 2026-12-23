@@ -3,7 +3,7 @@ FAIL HANDOFF PROJEK: WIRID-TASBIH (MuzRC/Wirid-Tasbih)
 Tarikh Kemaskini: 2026-12-23
 Package ID: com.muz.wiridtasbih
 Format Build: 1 Universal APK (Kotlin + Jetpack Compose, Gradle 8.9, AGP 8.7.3, JDK 21)
-Status Projek: LENGKAP (10 / 10 FASA SELESAI — SEDIA UNTUK COMMIT & BUILD APK)
+Status Projek: LENGKAP (10 / 10 FASA + PEMBAIKAN 1 KOMPILASI — SEDIA UNTUK PUSH & BUILD APK)
 ========================================================================
 
 [ARAHAN WAJIB - DILARANG DIPADAM]
@@ -63,9 +63,10 @@ PELAN 10 FASA & STATUS KERJA
 - Fasa 8: Modul penuh Tasbih Digital (Canvas progress ring, sasaran 33/99/100/Bebas, haptic, bunyi klik, keep screen on, zikir tersuai).
 - Fasa 9: Enjin & UI Kompas Kiblat Tepat (Sensor Fusion, GeomagneticField, uT + amaran gangguan + dialog animasi kalibrasi angka 8, GPS Live + cache berlabel).
 - Fasa 10 (Fasa Penutup): UpdateSectionCard.kt (butang Semak Kemas Kini Manual), SettingsTabScreen.kt (pilihan mod tema, palet warna, teks, tasbih, kebenaran & kredit), MainAppShell.kt (navigasi 4 tab + bar mini kemas kini), dan MainActivity.kt (penjejak foreground + onboarding + tema langsung) + kemaskini handoff.txt.
+- Pembaikan 1 (2026-12-23): Memperbaiki ralat sintaks string berbilang baris dalam app/src/main/java/com/muz/wiridtasbih/ui/qibla/QiblaTabScreen.kt (CalibrationGuideDialog) daripada log binaan v1.0.11 + semakan silang 32 fail Kotlin.
 
 [SEDANG DILAKSANAKAN]
-- Menunggu pengguna mengekstrak Fasa 10, membuat commit & push (tanpa [skip ci]) di Termux bagi mencetuskan binaan Universal APK pertama di GitHub Actions.
+- Pembaikan 1 (Fix Compile Release Kotlin v1.0.11): Memperbaiki ralat string berbilang baris pada CalibrationGuideDialog dalam QiblaTabScreen.kt (baris 851-853). Menunggu pengguna mengekstrak zip pembaikan dan menjalankan git pull --rebase & git push di Termux.
 
 [DALAM PERANCANGAN]
 - Ujian binaan GitHub Actions (Build Wirid-Tasbih Release APK) dan ujian pemasangan pada telefon Android (jika ada sebarang log ralat atau penambahbaikan UI/fungsi selepas ujian sebenar).
@@ -163,3 +164,8 @@ Fasa 10 (2026-12-23):
 - [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/MainActivity.kt
 - [DIUBAH]   handoff.txt
 (Tiada fail dipadam atau dijana semula dari Fasa 1 - Fasa 9.)
+
+Pembaikan 1 (2026-12-23):
+- [DIUBAH]   app/src/main/java/com/muz/wiridtasbih/ui/qibla/QiblaTabScreen.kt (betulkan string berbilang baris pada CalibrationGuideDialog)
+- [DIUBAH]   handoff.txt
+(Tiada fail fasa lain dijana semula dan tiada fail dipadam.)
