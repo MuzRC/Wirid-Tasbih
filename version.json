@@ -1,0 +1,9 @@
+{
+  "latestVersion": "1.0.12",
+  "versionCode": 12,
+  "releaseNotes": "- Pelancaran rasmi aplikasi Wirid-Tasbih v1 dengan pelbagai ciri lengkap.\n- Ciri kompas kiblat yang tepat untuk memudahkan penentuan arah kiblat.\n- Modul tasbih digital disediakan untuk mengira zikir dengan mudah.\n- Penambahan tab khusus untuk senarai wirid, doa pilihan, dan panduan lengkap.\n- Tetapan bacaan dan pilihan tema warna menarik mengikut selera anda.\n- Sokongan mod luar talian supaya aplikasi boleh digunakan tanpa internet.\n- Kemas kini automatik di latar belakang untuk memastikan data sentiasa terkini.\n- Pembaikan ralat pada panduan kalibrasi kiblat untuk pengalaman yang lebih lancar.",
+  "downloadUrl": "https://github.com/MuzRC/Wirid-Tasbih/releases/download/v1.0.12/Wirid-Tasbih-v1.0.12-signed.apk",
+  "apkName": "Wirid-Tasbih-v1.0.12-signed.apk",
+  "sha256": "1af9a9ce565cde6a69eb65090c0b883fe808b5a11d6a7c43aea1896da0350bf2",
+  "updatedAt": "2026-12-23T12:29:01.800632+00:00"
+}
