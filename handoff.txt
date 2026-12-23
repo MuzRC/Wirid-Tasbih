@@ -38,12 +38,12 @@ SEMAKAN ARAHAN #8 (AUTO-UPDATE MANUAL)
 - Baki Pelaksanaan: Fasa 10 (sambungkan butang Semak Kemas Kini Manual di tab Tetapan & penjejak foreground dalam MainActivity.kt).
 
 ========================================================================
-SEMAKAN KESELAMATAN & KUALITI (FASA 1 - FASA 7)
+SEMAKAN KESELAMATAN & KUALITI (FASA 1 - FASA 8)
 ========================================================================
-1. Tiada sebarang API key, token, kata laluan, atau data sulit dalam kod sumber UI Fasa 7.
-2. Paparan Arab/Jawi dikunci kepada LayoutDirection.Rtl + ArabicTypography (fon Noto Naskh Arabic tersimpan) dengan jarak baris luas (~1.95x) bagi mengelakkan harakat bertindih atau terpotong.
-3. Suis tunjuk/sembunyi berasingan (Arab/Jawi, Rumi, Terjemahan) dan pelaras saiz teks berfungsi secara langsung (live) dan disimpan ke storan offline; amaran mesra dipaparkan jika ketiga-tiga lapisan disembunyikan serentak.
-4. Semua rujukan model & repositori disahkan sepadan 100% dengan Fasa 2, Fasa 3, Fasa 5, dan Fasa 6.
+1. Tiada sebarang API key, token, kata laluan, atau data sulit dalam kod sumber Fasa 8.
+2. Semua 6 ID pautan zikir dari Wirid Selepas Solat (subhanallah, alhamdulillah, allahuakbar, istighfar, tahlil, ajirna) wujud dan sepadan 100% dalam TasbihPresets.kt; semua aksara Arab disahkan disokong oleh fon Noto Naskh Arabic terbina dalam.
+3. TasbihFeedback.kt melindungi panggilan Vibrator/AudioManager dengan runCatching dan sokongan penuh API 24-35 (VibratorManager untuk Android 12+).
+4. FLAG_KEEP_SCREEN_ON diurus secara bersih melalui DisposableEffect dan dilepaskan automatik apabila meninggalkan tab Tasbih.
 
 ========================================================================
 PELAN 10 FASA & STATUS KERJA
@@ -57,13 +57,13 @@ PELAN 10 FASA & STATUS KERJA
 - Fasa 4: Enjin Auto-Update latar belakang tahan skrin off + SHA-256 + auto-install tanpa freeze dan aliran kebenaran awal Lokasi & Notifikasi.
 - Fasa 5: Data lengkap 26 Wirid Selepas Solat (wirid_selepas_solat.json), ContentModels.kt, dan ContentRepository.kt.
 - Fasa 6: Data lengkap Doa Pilihan 01-08 berangkap + Doa Ringkas Tambahan + Doa Penutup (doa_pilihan.json) serta Panduan Rujukan (panduan_rujukan.json).
-- Fasa 7: UI penuh Tab Wirid, Doa Pilihan & Panduan (ReadingSettingsSheet.kt, WiridCard.kt, DoaSection.kt, PanduanSection.kt, WiridTabScreen.kt) lengkap dengan penapis Penuh/RINGKAS, bacaan Imam Wirid 20, pautan terus ke Tasbih, pelaras saiz teks & suis tunjuk/sembunyi berasingan + kemaskini handoff.txt.
+- Fasa 7: UI penuh Tab Wirid, Doa Pilihan & Panduan beserta panel kawalan saiz teks & suis tunjuk/sembunyi berasingan.
+- Fasa 8: Modul penuh Tasbih Digital (TasbihPresets.kt, TasbihFeedback.kt, TasbihRingButton.kt, TasbihTabScreen.kt) lengkap dengan Canvas progress ring, gelombang sentuhan, sasaran 33/99/100/Bebas, haptic, bunyi klik, keep screen on, zikir tersuai offline, dan sambungan pantas Tasbih -> Tahmid -> Takbir + kemaskini handoff.txt.
 
 [SEDANG DILAKSANAKAN]
-- Menunggu arahan pengguna untuk meneruskan ke Fasa 8 (Modul Tasbih Digital).
+- Menunggu arahan pengguna untuk meneruskan ke Fasa 9 (Enjin & UI Kompas Kiblat Tepat dengan Sensor Fusion, GeomagneticField, amaran medan magnet uT & kalibrasi angka 8).
 
 [DALAM PERANCANGAN]
-- Fasa 8: Modul Tasbih Digital (Canvas progress ring, target 33/99/100/bebas, haptic, bunyi klik, keep screen on, zikir tersuai/harian, pautan dari Wirid 21/23/25).
 - Fasa 9: Enjin & UI Kompas Kiblat Tepat (Sensor Fusion, GeomagneticField, uT + amaran gangguan + kalibrasi angka 8, GPS Live + cache berlabel).
 - Fasa 10: Tab Tetapan (tukar tema/warna live, butang Semak Kemas Kini Manual), MainActivity.kt & integrasi penuh 4 tab (commit & push akhir tanpa [skip ci] untuk bina APK pertama).
 
@@ -137,4 +137,11 @@ Fasa 7 (2026-12-23):
 - [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/ui/wirid/PanduanSection.kt
 - [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/ui/wirid/WiridTabScreen.kt
 - [DIUBAH]   handoff.txt
-(Tiada fail dipadam atau dijana semula dari Fasa 1 - Fasa 6.)
+
+Fasa 8 (2026-12-23):
+- [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/ui/tasbih/TasbihPresets.kt
+- [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/ui/tasbih/TasbihFeedback.kt
+- [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/ui/tasbih/TasbihRingButton.kt
+- [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/ui/tasbih/TasbihTabScreen.kt
+- [DIUBAH]   handoff.txt
+(Tiada fail dipadam atau dijana semula dari Fasa 1 - Fasa 7.)
