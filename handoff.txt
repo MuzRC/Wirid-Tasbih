@@ -38,12 +38,12 @@ SEMAKAN ARAHAN #8 (AUTO-UPDATE MANUAL)
 - Baki Pelaksanaan: Fasa 10 (sambungkan butang Semak Kemas Kini Manual di tab Tetapan & penjejak foreground dalam MainActivity.kt).
 
 ========================================================================
-SEMAKAN KESELAMATAN & KUALITI (FASA 1 - FASA 8)
+SEMAKAN KESELAMATAN & KUALITI (FASA 1 - FASA 9)
 ========================================================================
-1. Tiada sebarang API key, token, kata laluan, atau data sulit dalam kod sumber Fasa 8.
-2. Semua 6 ID pautan zikir dari Wirid Selepas Solat (subhanallah, alhamdulillah, allahuakbar, istighfar, tahlil, ajirna) wujud dan sepadan 100% dalam TasbihPresets.kt; semua aksara Arab disahkan disokong oleh fon Noto Naskh Arabic terbina dalam.
-3. TasbihFeedback.kt melindungi panggilan Vibrator/AudioManager dengan runCatching dan sokongan penuh API 24-35 (VibratorManager untuk Android 12+).
-4. FLAG_KEEP_SCREEN_ON diurus secara bersih melalui DisposableEffect dan dilepaskan automatik apabila meninggalkan tab Tasbih.
+1. Tiada sebarang API key, token, kata laluan, atau data sulit dalam kod sumber Fasa 9.
+2. Koordinat GPS hanya disimpan setempat (SharedPreferences MODE_PRIVATE) dan tidak dihantar ke mana-mana pelayan luar; Geocoder berjalan secara latar belakang pada Dispatchers.IO dengan kegagalan senyap jika offline.
+3. Dasar lokasi selamat dipatuhi sepenuhnya: tiada bandar lalai (default) secara senyap — jika tiada GPS & tiada cache, kompas tidak dipaparkan. Jika cache digunakan, label masa dikemas kini dipaparkan dengan jelas.
+4. Enjin kompas menggunakan Sensor Fusion (TYPE_ROTATION_VECTOR + sandaran accelerometer/magnetometer), penapis low-pass membulat tanpa lompatan 0°/360°, GeomagneticField untuk utara sebenar, semakan uT & status kalibrasi, serta pelepasan sensor/GPS automatik melalui DisposableEffect.
 
 ========================================================================
 PELAN 10 FASA & STATUS KERJA
@@ -58,14 +58,14 @@ PELAN 10 FASA & STATUS KERJA
 - Fasa 5: Data lengkap 26 Wirid Selepas Solat (wirid_selepas_solat.json), ContentModels.kt, dan ContentRepository.kt.
 - Fasa 6: Data lengkap Doa Pilihan 01-08 berangkap + Doa Ringkas Tambahan + Doa Penutup (doa_pilihan.json) serta Panduan Rujukan (panduan_rujukan.json).
 - Fasa 7: UI penuh Tab Wirid, Doa Pilihan & Panduan beserta panel kawalan saiz teks & suis tunjuk/sembunyi berasingan.
-- Fasa 8: Modul penuh Tasbih Digital (TasbihPresets.kt, TasbihFeedback.kt, TasbihRingButton.kt, TasbihTabScreen.kt) lengkap dengan Canvas progress ring, gelombang sentuhan, sasaran 33/99/100/Bebas, haptic, bunyi klik, keep screen on, zikir tersuai offline, dan sambungan pantas Tasbih -> Tahmid -> Takbir + kemaskini handoff.txt.
+- Fasa 8: Modul penuh Tasbih Digital (Canvas progress ring, sasaran 33/99/100/Bebas, haptic, bunyi klik, keep screen on, zikir tersuai).
+- Fasa 9: Enjin & UI Kompas Kiblat Tepat (QiblaCalculator.kt, QiblaSensorEngine.kt, QiblaLocationProvider.kt, QiblaCompassCanvas.kt, QiblaTabScreen.kt) dengan Sensor Fusion, GeomagneticField, amaran gangguan magnet uT, dialog animasi kalibrasi angka 8, dan dasar lokasi selamat GPS Live + cache berlabel + kemaskini handoff.txt.
 
 [SEDANG DILAKSANAKAN]
-- Menunggu arahan pengguna untuk meneruskan ke Fasa 9 (Enjin & UI Kompas Kiblat Tepat dengan Sensor Fusion, GeomagneticField, amaran medan magnet uT & kalibrasi angka 8).
+- Menunggu arahan pengguna untuk meneruskan ke Fasa 10 (Fasa Akhir: Tab Tetapan + Butang Semak Kemas Kini Manual, MainActivity.kt & integrasi penuh 4 tab).
 
 [DALAM PERANCANGAN]
-- Fasa 9: Enjin & UI Kompas Kiblat Tepat (Sensor Fusion, GeomagneticField, uT + amaran gangguan + kalibrasi angka 8, GPS Live + cache berlabel).
-- Fasa 10: Tab Tetapan (tukar tema/warna live, butang Semak Kemas Kini Manual), MainActivity.kt & integrasi penuh 4 tab (commit & push akhir tanpa [skip ci] untuk bina APK pertama).
+- Fasa 10: Tab Tetapan (tukar tema/warna live, kawalan teks/haptik, kredit, butang Semak Kemas Kini Manual), MainActivity.kt & integrasi penuh 4 tab (commit & push akhir tanpa [skip ci] untuk bina APK pertama).
 
 ========================================================================
 REKOD STRUKTUR FAIL (DIJANA / DIUBAH / DIPADAM / DITAMBAH)
@@ -144,4 +144,12 @@ Fasa 8 (2026-12-23):
 - [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/ui/tasbih/TasbihRingButton.kt
 - [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/ui/tasbih/TasbihTabScreen.kt
 - [DIUBAH]   handoff.txt
-(Tiada fail dipadam atau dijana semula dari Fasa 1 - Fasa 7.)
+
+Fasa 9 (2026-12-23):
+- [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/qibla/QiblaCalculator.kt
+- [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/qibla/QiblaSensorEngine.kt
+- [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/qibla/QiblaLocationProvider.kt
+- [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/ui/qibla/QiblaCompassCanvas.kt
+- [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/ui/qibla/QiblaTabScreen.kt
+- [DIUBAH]   handoff.txt
+(Tiada fail dipadam atau dijana semula dari Fasa 1 - Fasa 8.)
