@@ -32,16 +32,17 @@ SPESIFIKASI PROJEK DIKUNCI
 SEMAKAN ARAHAN #8 (AUTO-UPDATE MANUAL)
 ========================================================================
 - Fasa 1 (Siap): Infrastruktur version.json (downloadUrl + sha256) dalam build.yml dan BuildConfig.UPDATE_MANIFEST_URL dalam app/build.gradle.kts.
-- Fasa 2 (Siap): Semua permission (INTERNET, POST_NOTIFICATIONS, REQUEST_INSTALL_PACKAGES, WAKE_LOCK, FOREGROUND_SERVICE, FOREGROUND_SERVICE_DATA_SYNC), servis latar depan AppUpdateDownloadService (foregroundServiceType=dataSync, exported=false), dan FileProvider terhad kepada cache/updates/ sudah didaftarkan dalam AndroidManifest.xml & file_paths.xml.
-- Baki Pelaksanaan: Fasa 4 (kod AppUpdateDownloadService, semakan SHA-256 & pemasang APK tanpa freeze) dan Fasa 10 (butang Semak Kemas Kini Manual di tab Tetapan).
+- Fasa 2 (Siap): Permission lengkap (INTERNET, POST_NOTIFICATIONS, REQUEST_INSTALL_PACKAGES, WAKE_LOCK, FOREGROUND_SERVICE, FOREGROUND_SERVICE_DATA_SYNC), AppUpdateDownloadService (dataSync, exported=false), dan FileProvider terhad kepada cache/updates/.
+- Fasa 3 (Siap): Storan offline (onboardingCompleted, tetapan tema/bacaan/tasbih, cache lokasi selamat).
+- Baki Pelaksanaan: Fasa 4 (kod AppUpdateDownloadService tahan skrin off + semakan SHA-256 + pemasang APK tanpa freeze) dan Fasa 10 (butang Semak Kemas Kini Manual di tab Tetapan).
 
 ========================================================================
-SEMAKAN KESELAMATAN (FASA 1 & FASA 2)
+SEMAKAN KESELAMATAN (FASA 1 - FASA 3)
 ========================================================================
-1. Tiada sebarang API key, token, kata laluan, atau data sulit dalam kod sumber atau sumber XML.
-2. AndroidManifest.xml menetapkan allowBackup="false" dan usesCleartextTraffic="false" serta network_security_config.xml menyekat semua trafik HTTP biasa (HTTPS sahaja).
-3. AppUpdateDownloadService dan FileProvider ditetapkan android:exported="false" dan FileProvider hanya membenarkan laluan cache/updates/ sahaja.
-4. Fon Arab/Jawi Noto Naskh Arabic (Regular & Bold, lesen SIL OFL) disahkan menyokong 100% aksara Arab, harakat al-Quran, dan aksara khas Jawi.
+1. Tiada sebarang API key, token, kata laluan, atau data sulit dalam kod sumber.
+2. Storan SharedPreferences menggunakan Context.MODE_PRIVATE dan mengesahkan julat koordinat GPS sebelum disimpan (menolak NaN/Infinity/0,0/luar julat).
+3. Input zikir tersuai dihadkan panjangnya dan disanitasi sebelum disimpan ke JSON tempatan.
+4. Tiada lokasi bandar lalai (default) disimpan secara senyap dalam storan awal.
 
 ========================================================================
 PELAN 10 FASA & STATUS KERJA
@@ -50,13 +51,13 @@ PELAN 10 FASA & STATUS KERJA
 - Persediaan repo MuzRC/Wirid-Tasbih & 5 Repository Secrets.
 - Semakan build (3).yml & PDF panduan wirid-doa-selepas-solat-akuislam-2.0.pdf.
 - Fasa 1: Asas Gradle, .gitignore keselamatan, ProGuard/R8, dan .github/workflows/build.yml (1 Universal APK).
-- Fasa 2: AndroidManifest.xml (permission, servis latar depan, FileProvider), network_security_config.xml, file_paths.xml, strings.xml, themes.xml, ikon pelancar adaptif + sandaran PNG API 24-25, fon Noto Naskh Arabic (Regular & Bold), dan ArabicTypography.kt + kemaskini handoff.txt.
+- Fasa 2: AndroidManifest.xml, network_security_config.xml, file_paths.xml, strings.xml, themes.xml, ikon pelancar adaptif + sandaran PNG, fon Noto Naskh Arabic (Regular & Bold), dan ArabicTypography.kt.
+- Fasa 3: Model & repositori storan offline (AppPreferencesModels.kt, AppPreferencesRepository.kt), 9 skema warna Material 3 + warna semantik (ColorPalettes.kt), bentuk moden (AppShapes.kt), dan tema langsung Sistem/Cerah/Gelap/AMOLED (WiridTasbihTheme.kt) + kemaskini handoff.txt.
 
 [SEDANG DILAKSANAKAN]
-- Menunggu arahan pengguna untuk meneruskan ke Fasa 3 (Tema, Pilihan Warna & Storan Offline).
+- Menunggu arahan pengguna untuk meneruskan ke Fasa 4 (Enjin Auto-Update Latar Belakang & Skrin Permission Awal).
 
 [DALAM PERANCANGAN]
-- Fasa 3: Tema & palet warna (Sistem/Cerah/Gelap/AMOLED; Hijau Zamrud & Emas, Biru Malam, Pasir Gurun) + storan offline (tema, saiz teks, suis paparan, tasbih, cache lokasi).
 - Fasa 4: Enjin Auto-Update latar belakang (Arahan #8: tahan skrin off + SHA-256 + auto-install tanpa freeze) & skrin permission awal (Lokasi & Notifikasi).
 - Fasa 5: Data JSON Wirid Selepas Solat (01-26 lengkap, teks Arab berbaris disemak sahih, Rumi, Terjemahan, tag RINGKAS) + model & pemuat aset.
 - Fasa 6: Data JSON Doa Pilihan (01-08 berangkap + Doa Ringkas + Doa Penutup) & Panduan Rujukan (Panduan Rumi, Adab, Asal Usul, Soalan Lazim, Kredit).
@@ -99,4 +100,12 @@ Fasa 2 (2026-12-23):
 - [DITAMBAH] app/src/main/res/font/arabic_naskh.xml
 - [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/ui/theme/ArabicTypography.kt
 - [DIUBAH]   handoff.txt
-(Tiada fail dipadam atau dijana semula dari Fasa 1.)
+
+Fasa 3 (2026-12-23):
+- [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/data/preferences/AppPreferencesModels.kt
+- [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/data/preferences/AppPreferencesRepository.kt
+- [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/ui/theme/ColorPalettes.kt
+- [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/ui/theme/AppShapes.kt
+- [DITAMBAH] app/src/main/java/com/muz/wiridtasbih/ui/theme/WiridTasbihTheme.kt
+- [DIUBAH]   handoff.txt
+(Tiada fail dipadam atau dijana semula dari Fasa 1 & Fasa 2.)
